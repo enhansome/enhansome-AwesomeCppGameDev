@@ -19,7 +19,7 @@
             "open_issues": 250,
             "owner": "isocpp",
             "repo": "CppCoreGuidelines",
-            "stars": 45502,
+            "stars": 45505,
             "topics": []
           },
           "first_seen": "2026-08-28T14:23:32.046Z"
@@ -36,11 +36,11 @@
             "id": 1357796,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T23:27:12Z",
+            "last_commit": "2026-11-28T21:16:49Z",
             "open_issues": 2558,
             "owner": "emscripten-core",
             "repo": "emscripten",
-            "stars": 27799,
+            "stars": 27797,
             "topics": [
               "emscripten",
               "hacktoberfest",
@@ -63,10 +63,10 @@
             "language": "C",
             "license": "MIT",
             "last_commit": "2026-11-25T04:30:04Z",
-            "open_issues": 290,
+            "open_issues": 291,
             "owner": "libuv",
             "repo": "libuv",
-            "stars": 27358,
+            "stars": 27360,
             "topics": [
               "asynchronous",
               "deep-io",
@@ -96,7 +96,7 @@
             "open_issues": 4,
             "owner": "AnthonyCalandra",
             "repo": "modern-cpp-features",
-            "stars": 21969,
+            "stars": 21970,
             "topics": [
               "cpp",
               "cpp11",
@@ -120,11 +120,11 @@
             "id": 51905353,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T19:03:39Z",
-            "open_issues": 2158,
+            "last_commit": "2026-11-29T02:08:54Z",
+            "open_issues": 2163,
             "owner": "apache",
             "repo": "arrow",
-            "stars": 17365,
+            "stars": 17374,
             "topics": [
               "arrow",
               "parquet"
@@ -172,7 +172,7 @@
             "open_issues": 21,
             "owner": "mortennobel",
             "repo": "cpp-cheatsheet",
-            "stars": 3578,
+            "stars": 3577,
             "topics": [
               "cheatsheet",
               "cpp",
@@ -195,7 +195,7 @@
             "language": "C++",
             "license": "MIT",
             "last_commit": "2026-11-09T14:13:41Z",
-            "open_issues": 13,
+            "open_issues": 14,
             "owner": "skypjack",
             "repo": "uvw",
             "stars": 2064,
@@ -252,7 +252,7 @@
             "open_issues": 33,
             "owner": "eliaskosunen",
             "repo": "scnlib",
-            "stars": 1320,
+            "stars": 1319,
             "topics": [
               "c-plus-plus",
               "cpp",
@@ -1625,8 +1625,8 @@
                 "id": 26255337,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-10-26T03:17:37Z",
-                "open_issues": 81,
+                "last_commit": "2026-11-28T17:34:23Z",
+                "open_issues": 80,
                 "owner": "cameron314",
                 "repo": "concurrentqueue",
                 "stars": 12545,
@@ -1650,7 +1650,7 @@
                 "open_issues": 41,
                 "owner": "taskflow",
                 "repo": "taskflow",
-                "stars": 12257,
+                "stars": 12259,
                 "topics": [
                   "concurrent-programming",
                   "cuda-programming",
@@ -1687,7 +1687,7 @@
                 "open_issues": 61,
                 "owner": "progschj",
                 "repo": "ThreadPool",
-                "stars": 8831,
+                "stars": 8830,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -1735,10 +1735,10 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-07T23:49:01Z",
-                "open_issues": 1001,
+                "open_issues": 1003,
                 "owner": "chriskohlhoff",
                 "repo": "asio",
-                "stars": 6250,
+                "stars": 6253,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -1798,7 +1798,7 @@
                 "open_issues": 113,
                 "owner": "lewissbaker",
                 "repo": "cppcoro",
-                "stars": 3893,
+                "stars": 3892,
                 "topics": [
                   "async",
                   "async-await",
@@ -1967,7 +1967,7 @@
                 "open_issues": 29,
                 "owner": "vit-vit",
                 "repo": "CTPL",
-                "stars": 2033,
+                "stars": 2034,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -2890,11 +2890,11 @@
                 "id": 192805335,
                 "language": "C",
                 "license": "MIT",
-                "last_commit": "2026-11-28T01:57:18Z",
-                "open_issues": 227,
+                "last_commit": "2026-11-28T21:36:03Z",
+                "open_issues": 225,
                 "owner": "microsoft",
                 "repo": "mimalloc",
-                "stars": 13586,
+                "stars": 13591,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -2915,7 +2915,7 @@
                 "open_issues": 373,
                 "owner": "jemalloc",
                 "repo": "jemalloc",
-                "stars": 11290,
+                "stars": 11292,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -2983,7 +2983,7 @@
                 "open_issues": 53,
                 "owner": "GrapheneOS",
                 "repo": "hardened_malloc",
-                "stars": 2083,
+                "stars": 2082,
                 "topics": [
                   "grapheneos",
                   "hardening",
@@ -3039,8 +3039,8 @@
                 "id": 164874285,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-18T11:24:50Z",
-                "open_issues": 55,
+                "last_commit": "2026-11-28T15:01:16Z",
+                "open_issues": 56,
                 "owner": "microsoft",
                 "repo": "snmalloc",
                 "stars": 1983,
@@ -3068,7 +3068,7 @@
                 "open_issues": 52,
                 "owner": "vimpunk",
                 "repo": "mio",
-                "stars": 1960,
+                "stars": 1961,
                 "topics": [
                   "cpp",
                   "cpp11",
@@ -3174,7 +3174,7 @@
                 "open_issues": 36,
                 "owner": "daanx",
                 "repo": "mimalloc-bench",
-                "stars": 521,
+                "stars": 522,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -3927,11 +3927,11 @@
                 "id": 11171548,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-27T15:43:12Z",
+                "last_commit": "2026-11-29T10:27:44Z",
                 "open_issues": 48,
                 "owner": "nlohmann",
                 "repo": "json",
-                "stars": 51019,
+                "stars": 51023,
                 "topics": [
                   "bson",
                   "cbor",
@@ -3972,7 +3972,7 @@
                 "open_issues": 81,
                 "owner": "simdjson",
                 "repo": "simdjson",
-                "stars": 24663,
+                "stars": 24665,
                 "topics": [
                   "aarch64",
                   "arm64",
@@ -4014,7 +4014,7 @@
                 "open_issues": 81,
                 "owner": "simdjson",
                 "repo": "simdjson",
-                "stars": 24663,
+                "stars": 24665,
                 "topics": [
                   "aarch64",
                   "arm64",
@@ -4077,7 +4077,7 @@
                 "open_issues": 207,
                 "owner": "jbeder",
                 "repo": "yaml-cpp",
-                "stars": 6147,
+                "stars": 6149,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -4119,7 +4119,7 @@
                 "open_issues": 16,
                 "owner": "zeux",
                 "repo": "pugixml",
-                "stars": 4677,
+                "stars": 4678,
                 "topics": [
                   "dom",
                   "xml",
@@ -4145,7 +4145,7 @@
                 "open_issues": 99,
                 "owner": "zserge",
                 "repo": "jsmn",
-                "stars": 4215,
+                "stars": 4217,
                 "topics": [
                   "json-data",
                   "json-string",
@@ -4166,11 +4166,11 @@
                 "id": 5421296,
                 "language": "Lean",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-18T04:34:50Z",
+                "last_commit": "2026-11-29T06:43:12Z",
                 "open_issues": 4,
                 "owner": "tinyobjloader",
                 "repo": "tinyobjloader",
-                "stars": 3910,
+                "stars": 3911,
                 "topics": [
                   "3d",
                   "c-plus-plus",
@@ -4379,7 +4379,7 @@
                 "open_issues": 1,
                 "owner": "vincentlaucsb",
                 "repo": "csv-parser",
-                "stars": 1143,
+                "stars": 1144,
                 "topics": [
                   "c-plus-plus",
                   "c-plus-plus-11",
@@ -4409,7 +4409,7 @@
                 "language": "C++",
                 "license": "BSD-3-Clause",
                 "last_commit": "2026-11-21T04:40:41Z",
-                "open_issues": 1,
+                "open_issues": 2,
                 "owner": "d99kris",
                 "repo": "rapidcsv",
                 "stars": 1082,
@@ -4440,7 +4440,7 @@
                 "language": "C",
                 "license": "Unlicense",
                 "last_commit": "2026-11-09T16:32:44Z",
-                "open_issues": 2,
+                "open_issues": 3,
                 "owner": "sheredom",
                 "repo": "json.h",
                 "stars": 845,
@@ -4491,7 +4491,7 @@
                 "open_issues": 20,
                 "owner": "ddiakopoulos",
                 "repo": "tinyply",
-                "stars": 737,
+                "stars": 738,
                 "topics": [
                   "3d-graphics",
                   "computer-vision",
@@ -4690,7 +4690,7 @@
                 "open_issues": 6,
                 "owner": "rxi",
                 "repo": "ini",
-                "stars": 407,
+                "stars": 406,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -5411,11 +5411,11 @@
                 "id": 6930489,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-27T17:35:41Z",
+                "last_commit": "2026-11-28T17:36:02Z",
                 "open_issues": 261,
                 "owner": "meta",
                 "repo": "watchman",
-                "stars": 13774,
+                "stars": 13778,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -5436,7 +5436,7 @@
                 "open_issues": 652,
                 "owner": "littlefs-project",
                 "repo": "littlefs",
-                "stars": 7036,
+                "stars": 7037,
                 "topics": [
                   "embedded",
                   "filesystem",
@@ -5687,11 +5687,11 @@
                 "id": 23357588,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T10:08:32Z",
-                "open_issues": 367,
+                "last_commit": "2026-11-29T10:08:45Z",
+                "open_issues": 364,
                 "owner": "protocolbuffers",
                 "repo": "protobuf",
-                "stars": 72213,
+                "stars": 72210,
                 "topics": [
                   "marshalling",
                   "protobuf",
@@ -5718,7 +5718,7 @@
                 "language": "C++",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-23T13:45:02Z",
-                "open_issues": 345,
+                "open_issues": 346,
                 "owner": "google",
                 "repo": "flatbuffers",
                 "stars": 26668,
@@ -5759,11 +5759,11 @@
                 "id": 9090933,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T02:59:42Z",
-                "open_issues": 368,
+                "last_commit": "2026-11-29T09:20:17Z",
+                "open_issues": 371,
                 "owner": "capnproto",
                 "repo": "capnproto",
-                "stars": 13263,
+                "stars": 13264,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -5784,7 +5784,7 @@
                 "open_issues": 0,
                 "owner": "Neargye",
                 "repo": "magic_enum",
-                "stars": 6257,
+                "stars": 6258,
                 "topics": [
                   "c-plus-plus",
                   "c-plus-plus-17",
@@ -5846,7 +5846,7 @@
                 "open_issues": 150,
                 "owner": "rttrorg",
                 "repo": "rttr",
-                "stars": 3485,
+                "stars": 3486,
                 "topics": [
                   "c-plus-plus",
                   "cmake",
@@ -5873,7 +5873,7 @@
                 "language": null,
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T03:33:21Z",
-                "open_issues": 113,
+                "open_issues": 115,
                 "owner": "msgpack",
                 "repo": "msgpack-c",
                 "stars": 3364,
@@ -5934,7 +5934,7 @@
                 "open_issues": 10,
                 "owner": "felixguendling",
                 "repo": "cista",
-                "stars": 2257,
+                "stars": 2258,
                 "topics": [
                   "benchmark",
                   "cpp",
@@ -5961,8 +5961,8 @@
                 "id": 35449048,
                 "language": "C++",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-28T10:23:08Z",
-                "open_issues": 48,
+                "last_commit": "2026-11-29T10:16:42Z",
+                "open_issues": 41,
                 "owner": "aantron",
                 "repo": "better-enums",
                 "stars": 1831,
@@ -6080,7 +6080,7 @@
                 "open_issues": 1,
                 "owner": "AustinBrunkhorst",
                 "repo": "CPP-Reflection",
-                "stars": 705,
+                "stars": 706,
                 "topics": [
                   "automation",
                   "build",
@@ -6175,7 +6175,7 @@
                 "open_issues": 23,
                 "owner": "Manu343726",
                 "repo": "ctti",
-                "stars": 613,
+                "stars": 612,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -7017,7 +7017,7 @@
                 "open_issues": 135,
                 "owner": "Tencent",
                 "repo": "libco",
-                "stars": 8701,
+                "stars": 8702,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -7476,11 +7476,11 @@
                 "id": 204593825,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T07:06:22Z",
-                "open_issues": 599,
+                "last_commit": "2026-11-29T07:06:53Z",
+                "open_issues": 602,
                 "owner": "microsoft",
                 "repo": "STL",
-                "stars": 11193,
+                "stars": 11194,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -7501,7 +7501,7 @@
                 "open_issues": 112,
                 "owner": "electronicarts",
                 "repo": "EASTL",
-                "stars": 9404,
+                "stars": 9403,
                 "topics": [
                   "c-plus-plus",
                   "c-plus-plus-11",
@@ -7574,7 +7574,7 @@
                 "open_issues": 43,
                 "owner": "skarupke",
                 "repo": "flat_hash_map",
-                "stars": 1863,
+                "stars": 1864,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -7637,7 +7637,7 @@
                 "open_issues": 0,
                 "owner": "P-p-H-d",
                 "repo": "mlib",
-                "stars": 1164,
+                "stars": 1163,
                 "topics": [
                   "algorithms",
                   "array",
@@ -8278,11 +8278,11 @@
                 "id": 26038648,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T09:22:00Z",
-                "open_issues": 56,
+                "last_commit": "2026-11-28T16:34:28Z",
+                "open_issues": 57,
                 "owner": "gabime",
                 "repo": "spdlog",
-                "stars": 29841,
+                "stars": 29847,
                 "topics": [
                   "cpp",
                   "cpp11",
@@ -8305,11 +8305,11 @@
                 "id": 7056202,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-27T19:42:29Z",
-                "open_issues": 13,
+                "last_commit": "2026-11-29T10:29:16Z",
+                "open_issues": 11,
                 "owner": "fmtlib",
                 "repo": "fmt",
-                "stars": 25977,
+                "stars": 25985,
                 "topics": [
                   "c-plus-plus",
                   "chrono",
@@ -8343,7 +8343,7 @@
                 "open_issues": 46,
                 "owner": "google",
                 "repo": "glog",
-                "stars": 7370,
+                "stars": 7369,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -8395,7 +8395,7 @@
                 "open_issues": 50,
                 "owner": "fpillet",
                 "repo": "NSLogger",
-                "stars": 4973,
+                "stars": 4972,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -8445,7 +8445,7 @@
                 "open_issues": 20,
                 "owner": "p-ranav",
                 "repo": "tabulate",
-                "stars": 2183,
+                "stars": 2182,
                 "topics": [
                   "aligned",
                   "alignment",
@@ -9115,11 +9115,11 @@
                 "id": 10744183,
                 "language": "Go",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T00:13:40Z",
-                "open_issues": 484,
+                "last_commit": "2026-11-29T09:11:03Z",
+                "open_issues": 483,
                 "owner": "netdata",
                 "repo": "netdata",
-                "stars": 81675,
+                "stars": 81686,
                 "topics": [
                   "ai",
                   "anomaly-detection",
@@ -9158,10 +9158,10 @@
                 "language": "C",
                 "license": "MIT",
                 "last_commit": "2026-11-27T22:55:14Z",
-                "open_issues": 317,
+                "open_issues": 316,
                 "owner": "winsiderss",
                 "repo": "systeminformer",
-                "stars": 16604,
+                "stars": 16607,
                 "topics": [
                   "administrator",
                   "benchmarking",
@@ -9198,8 +9198,8 @@
                 "id": 17253131,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-26T11:00:00Z",
-                "open_issues": 47,
+                "last_commit": "2026-11-28T18:46:53Z",
+                "open_issues": 48,
                 "owner": "baldurk",
                 "repo": "renderdoc",
                 "stars": 11364,
@@ -9232,10 +9232,10 @@
                 "language": "C++",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T15:38:08Z",
-                "open_issues": 165,
+                "open_issues": 166,
                 "owner": "google",
                 "repo": "benchmark",
-                "stars": 10544,
+                "stars": 10547,
                 "topics": [
                   "benchmark"
                 ]
@@ -9602,11 +9602,11 @@
                 "id": 142042657,
                 "language": "C#",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-22T18:02:30Z",
+                "last_commit": "2026-11-28T17:28:22Z",
                 "open_issues": 8,
                 "owner": "CXWorld",
                 "repo": "CapFrameX",
-                "stars": 1411,
+                "stars": 1414,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -10446,11 +10446,11 @@
                 "id": 39840932,
                 "language": "C++",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-28T08:16:55Z",
-                "open_issues": 572,
+                "last_commit": "2026-11-28T22:11:15Z",
+                "open_issues": 570,
                 "owner": "google",
                 "repo": "googletest",
-                "stars": 39797,
+                "stars": 39801,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -10471,7 +10471,7 @@
                 "open_issues": 472,
                 "owner": "catchorg",
                 "repo": "Catch2",
-                "stars": 21624,
+                "stars": 21632,
                 "topics": [
                   "bdd",
                   "cpp",
@@ -10501,7 +10501,7 @@
                 "open_issues": 146,
                 "owner": "doctest",
                 "repo": "doctest",
-                "stars": 6987,
+                "stars": 6993,
                 "topics": [
                   "c-plus-plus",
                   "cpp",
@@ -10851,7 +10851,7 @@
                 "open_issues": 138,
                 "owner": "dhg",
                 "repo": "Skeleton",
-                "stars": 19330,
+                "stars": 19329,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -10868,11 +10868,11 @@
                 "id": 32873313,
                 "language": "C",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-28T10:11:07Z",
-                "open_issues": 3400,
+                "last_commit": "2026-11-29T10:06:23Z",
+                "open_issues": 3407,
                 "owner": "systemd",
                 "repo": "systemd",
-                "stars": 17071,
+                "stars": 17075,
                 "topics": [
                   "c",
                   "init",
@@ -10900,7 +10900,7 @@
                 "open_issues": 97,
                 "owner": "microsoft",
                 "repo": "Detours",
-                "stars": 6434,
+                "stars": 6435,
                 "topics": [
                   "hacktoberfest",
                   "microsoft"
@@ -11068,7 +11068,7 @@
                 "open_issues": 67,
                 "owner": "mutouyun",
                 "repo": "cpp-ipc",
-                "stars": 2235,
+                "stars": 2237,
                 "topics": [
                   "cpp",
                   "cpp17",
@@ -11124,7 +11124,7 @@
                 "open_issues": 51,
                 "owner": "microsoft",
                 "repo": "cppwinrt",
-                "stars": 1883,
+                "stars": 1884,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -11178,7 +11178,7 @@
                 "open_issues": 1,
                 "owner": "sheredom",
                 "repo": "subprocess.h",
-                "stars": 1445,
+                "stars": 1446,
                 "topics": [
                   "c",
                   "cpp",
@@ -11205,7 +11205,7 @@
                 "open_issues": 36,
                 "owner": "samhocevar",
                 "repo": "portable-file-dialogs",
-                "stars": 1269,
+                "stars": 1270,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -11351,7 +11351,7 @@
                 "id": 163561785,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T10:27:45Z",
+                "last_commit": "2026-11-29T10:31:01Z",
                 "open_issues": 87,
                 "owner": "area9innovation",
                 "repo": "flow9",
@@ -11822,11 +11822,11 @@
                 "id": 4869294,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T03:56:55Z",
-                "open_issues": 798,
+                "last_commit": "2026-11-29T09:57:27Z",
+                "open_issues": 804,
                 "owner": "radareorg",
                 "repo": "radare2",
-                "stars": 25525,
+                "stars": 25533,
                 "topics": [
                   "binary-analysis",
                   "c",
@@ -11858,7 +11858,7 @@
                 "open_issues": 77,
                 "owner": "jarro2783",
                 "repo": "cxxopts",
-                "stars": 4830,
+                "stars": 4831,
                 "topics": [
                   "c-plus-plus",
                   "option-parser",
@@ -12024,7 +12024,7 @@
                 "open_issues": 55,
                 "owner": "muellan",
                 "repo": "clipp",
-                "stars": 1327,
+                "stars": 1328,
                 "topics": [
                   "args",
                   "argument-parser",
@@ -12341,11 +12341,11 @@
                 "id": 75821432,
                 "language": "LLVM",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T09:35:00Z",
-                "open_issues": 43232,
+                "last_commit": "2026-11-29T10:30:46Z",
+                "open_issues": 43270,
                 "owner": "llvm",
                 "repo": "llvm-project",
-                "stars": 41634,
+                "stars": 41643,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -12366,7 +12366,7 @@
                 "open_issues": 23,
                 "owner": "andreasfertig",
                 "repo": "cppinsights",
-                "stars": 4693,
+                "stars": 4692,
                 "topics": [
                   "ast",
                   "clang",
@@ -12404,7 +12404,7 @@
                 "open_issues": 33,
                 "owner": "standardese",
                 "repo": "cppast",
-                "stars": 1789,
+                "stars": 1788,
                 "topics": [
                   "ast",
                   "cplusplus",
@@ -12995,10 +12995,10 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-22T15:39:51Z",
-                "open_issues": 575,
+                "open_issues": 576,
                 "owner": "x64dbg",
                 "repo": "x64dbg",
-                "stars": 50412,
+                "stars": 50422,
                 "topics": [
                   "binary-analysis",
                   "ctf",
@@ -13242,7 +13242,7 @@
                 "id": 1257507925,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T09:50:25Z",
+                "last_commit": "2026-11-29T00:40:18Z",
                 "open_issues": 33,
                 "owner": "LogBrewCo",
                 "repo": "sdk",
@@ -13292,11 +13292,11 @@
             "id": 20159867,
             "language": "C",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-26T18:20:57Z",
+            "last_commit": "2026-11-28T19:39:37Z",
             "open_issues": 20,
             "owner": "nothings",
             "repo": "stb",
-            "stars": 35119,
+            "stars": 35120,
             "topics": []
           },
           "first_seen": "2026-08-28T14:23:32.046Z"
@@ -13313,8 +13313,8 @@
             "id": 104231541,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T16:28:59Z",
-            "open_issues": 371,
+            "last_commit": "2026-11-28T21:21:11Z",
+            "open_issues": 373,
             "owner": "abseil",
             "repo": "abseil-cpp",
             "stars": 18218,
@@ -13338,7 +13338,7 @@
             "open_issues": 2596,
             "owner": "OpenGenus",
             "repo": "cosmos",
-            "stars": 13750,
+            "stars": 13749,
             "topics": [
               "algorithm",
               "datastructures",
@@ -13372,10 +13372,10 @@
             "language": "C",
             "license": "Zlib",
             "last_commit": "2026-11-26T19:00:17Z",
-            "open_issues": 126,
+            "open_issues": 127,
             "owner": "floooh",
             "repo": "sokol",
-            "stars": 10470,
+            "stars": 10469,
             "topics": []
           },
           "first_seen": "2026-08-28T14:23:32.046Z"
@@ -13396,7 +13396,7 @@
             "open_issues": 7,
             "owner": "r-lyeh",
             "repo": "single_file_libs",
-            "stars": 10044,
+            "stars": 10043,
             "topics": []
           },
           "first_seen": "2026-08-28T14:23:32.046Z"
@@ -13438,7 +13438,7 @@
             "open_issues": 30,
             "owner": "RandyGaul",
             "repo": "cute_headers",
-            "stars": 5105,
+            "stars": 5106,
             "topics": [
               "audio",
               "c",
@@ -13472,7 +13472,7 @@
             "open_issues": 22,
             "owner": "mattiasgustavsson",
             "repo": "libs",
-            "stars": 2312,
+            "stars": 2313,
             "topics": []
           },
           "first_seen": "2026-08-28T14:23:32.046Z"
@@ -13493,7 +13493,7 @@
             "open_issues": 4,
             "owner": "mackron",
             "repo": "dr_libs",
-            "stars": 1908,
+            "stars": 1910,
             "topics": [
               "audio",
               "decoding",
@@ -13520,7 +13520,7 @@
             "open_issues": 5,
             "owner": "raizam",
             "repo": "gamedev_libraries",
-            "stars": 1799,
+            "stars": 1798,
             "topics": [
               "c",
               "cplusplus",
@@ -13578,7 +13578,7 @@
             "open_issues": 6,
             "owner": "zpl-c",
             "repo": "zpl",
-            "stars": 1079,
+            "stars": 1078,
             "topics": [
               "c",
               "cli",
@@ -13730,7 +13730,7 @@
             "open_issues": 2,
             "owner": "bkaradzic",
             "repo": "bx",
-            "stars": 692,
+            "stars": 693,
             "topics": []
           },
           "first_seen": "2026-08-28T14:23:32.046Z"
@@ -14015,7 +14015,7 @@
             "open_issues": 1,
             "owner": "yui0",
             "repo": "slibs",
-            "stars": 139,
+            "stars": 138,
             "topics": [
               "aac",
               "alsa",
@@ -14144,7 +14144,7 @@
             "id": 79504908,
             "language": "C++",
             "license": "ISC",
-            "last_commit": "2026-11-28T03:08:59Z",
+            "last_commit": "2026-11-29T08:54:19Z",
             "open_issues": 2,
             "owner": "bluescan",
             "repo": "tacent",
@@ -14816,10 +14816,10 @@
             "language": "C++",
             "license": "MIT",
             "last_commit": "2026-11-26T23:52:18Z",
-            "open_issues": 19147,
+            "open_issues": 19157,
             "owner": "godotengine",
             "repo": "godot",
-            "stars": 120993,
+            "stars": 121130,
             "topics": [
               "game-development",
               "game-engine",
@@ -14845,10 +14845,10 @@
             "language": "C",
             "license": "Zlib",
             "last_commit": "2026-11-27T19:44:54Z",
-            "open_issues": 7,
+            "open_issues": 9,
             "owner": "raysan5",
             "repo": "raylib",
-            "stars": 35819,
+            "stars": 35826,
             "topics": [
               "android",
               "c",
@@ -14885,11 +14885,11 @@
             "id": 21331090,
             "language": "JavaScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T10:13:20Z",
-            "open_issues": 661,
+            "last_commit": "2026-11-29T01:44:08Z",
+            "open_issues": 663,
             "owner": "4ian",
             "repo": "GDevelop",
-            "stars": 29398,
+            "stars": 29435,
             "topics": [
               "2d-game",
               "2d-game-engine",
@@ -14930,7 +14930,7 @@
             "open_issues": 15,
             "owner": "id-Software",
             "repo": "DOOM",
-            "stars": 19971,
+            "stars": 19973,
             "topics": []
           },
           "first_seen": "2026-08-28T14:23:32.046Z"
@@ -14951,7 +14951,7 @@
             "open_issues": 1322,
             "owner": "cheat-engine",
             "repo": "cheat-engine",
-            "stars": 19535,
+            "stars": 19538,
             "topics": []
           },
           "first_seen": "2026-08-28T14:23:32.046Z"
@@ -14968,11 +14968,11 @@
             "id": 19696006,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T02:14:12Z",
+            "last_commit": "2026-11-29T02:15:16Z",
             "open_issues": 509,
             "owner": "playcanvas",
             "repo": "engine",
-            "stars": 17391,
+            "stars": 17402,
             "topics": [
               "3d-gaussian-splatting",
               "3dgs",
@@ -15011,7 +15011,7 @@
             "open_issues": 207,
             "owner": "SFTtech",
             "repo": "openage",
-            "stars": 14649,
+            "stars": 14652,
             "topics": [
               "age-of-empires",
               "c-plus-plus",
@@ -15048,11 +15048,11 @@
             "id": 1204412,
             "language": "C++",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-27T21:32:59Z",
-            "open_issues": 1523,
+            "last_commit": "2026-11-28T20:10:29Z",
+            "open_issues": 1521,
             "owner": "TrinityCore",
             "repo": "TrinityCore",
-            "stars": 10913,
+            "stars": 10914,
             "topics": [
               "hacktoberfest",
               "linux",
@@ -15102,11 +15102,11 @@
             "id": 345337,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T06:42:19Z",
+            "last_commit": "2026-11-29T06:49:11Z",
             "open_issues": 1040,
             "owner": "openframeworks",
             "repo": "openFrameworks",
-            "stars": 10477,
+            "stars": 10476,
             "topics": [
               "android",
               "audio",
@@ -15139,11 +15139,11 @@
             "id": 37770961,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-28T07:05:44Z",
+            "last_commit": "2026-11-28T13:21:24Z",
             "open_issues": 113,
             "owner": "turanszkij",
             "repo": "WickedEngine",
-            "stars": 7384,
+            "stars": 7389,
             "topics": [
               "audio",
               "directx12",
@@ -15180,7 +15180,7 @@
             "open_issues": 363,
             "owner": "cinder",
             "repo": "Cinder",
-            "stars": 5551,
+            "stars": 5550,
             "topics": []
           },
           "first_seen": "2026-08-28T14:23:32.046Z"
@@ -15233,8 +15233,8 @@
             "id": 47069819,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-28T01:17:54Z",
-            "open_issues": 165,
+            "last_commit": "2026-11-28T18:41:48Z",
+            "open_issues": 164,
             "owner": "OGRECave",
             "repo": "ogre",
             "stars": 4713,
@@ -15319,7 +15319,7 @@
             "open_issues": 25,
             "owner": "ketoo",
             "repo": "NoahGameFrame",
-            "stars": 4173,
+            "stars": 4172,
             "topics": [
               "architecture",
               "game",
@@ -15353,7 +15353,7 @@
             "open_issues": 35,
             "owner": "nem0",
             "repo": "LumixEngine",
-            "stars": 3915,
+            "stars": 3917,
             "topics": [
               "3d-game-engine",
               "data-oriented-design",
@@ -15379,7 +15379,7 @@
             "id": 43295328,
             "language": "C",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-26T13:41:04Z",
+            "last_commit": "2026-11-28T18:23:27Z",
             "open_issues": 47,
             "owner": "amzeratul",
             "repo": "halley",
@@ -15404,7 +15404,7 @@
             "open_issues": 298,
             "owner": "OpenXRay",
             "repo": "xray-16",
-            "stars": 3620,
+            "stars": 3621,
             "topics": [
               "3d-engine",
               "arm64",
@@ -15497,11 +15497,11 @@
             "id": 61415047,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T00:23:04Z",
+            "last_commit": "2026-11-29T01:59:34Z",
             "open_issues": 14,
             "owner": "PanosK92",
             "repo": "SpartanEngine",
-            "stars": 3270,
+            "stars": 3269,
             "topics": [
               "atmospheric-scattering",
               "bindless",
@@ -15543,7 +15543,7 @@
             "open_issues": 133,
             "owner": "guillaumechereau",
             "repo": "goxel",
-            "stars": 3245,
+            "stars": 3246,
             "topics": [
               "voxel-editors",
               "voxels"
@@ -15584,11 +15584,11 @@
             "id": 9880335,
             "language": "C++",
             "license": null,
-            "last_commit": "2026-11-28T08:55:00Z",
+            "last_commit": "2026-11-29T09:34:47Z",
             "open_issues": 51,
             "owner": "qt",
             "repo": "qtbase",
-            "stars": 3118,
+            "stars": 3122,
             "topics": [
               "c-plus-plus",
               "qt",
@@ -15613,7 +15613,7 @@
             "open_issues": 4,
             "owner": "eduard-permyakov",
             "repo": "permafrost-engine",
-            "stars": 2774,
+            "stars": 2775,
             "topics": [
               "c",
               "game-engine",
@@ -15726,11 +15726,11 @@
             "id": 18179848,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-27T12:37:48Z",
+            "last_commit": "2026-11-29T09:27:59Z",
             "open_issues": 34,
             "owner": "ezEngine",
             "repo": "ezEngine",
-            "stars": 2040,
+            "stars": 2041,
             "topics": [
               "3d-game-engine",
               "3d-graphics",
@@ -15793,7 +15793,7 @@
             "open_issues": 22,
             "owner": "orangeduck",
             "repo": "Corange",
-            "stars": 2006,
+            "stars": 2005,
             "topics": []
           },
           "first_seen": "2026-08-28T14:23:32.046Z"
@@ -15869,7 +15869,7 @@
             "id": 23955091,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-22T20:24:43Z",
+            "last_commit": "2026-11-28T21:12:34Z",
             "open_issues": 13,
             "owner": "godlikepanos",
             "repo": "anki-3d-engine",
@@ -15905,7 +15905,7 @@
             "open_issues": 2,
             "owner": "jmorton06",
             "repo": "Lumos",
-            "stars": 1606,
+            "stars": 1607,
             "topics": [
               "cpp17",
               "ecs",
@@ -15957,11 +15957,11 @@
             "id": 44341523,
             "language": "C",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T09:09:18Z",
-            "open_issues": 52,
+            "last_commit": "2026-11-29T07:55:16Z",
+            "open_issues": 46,
             "owner": "vengi-voxel",
             "repo": "vengi",
-            "stars": 1453,
+            "stars": 1455,
             "topics": [
               "ace-of-spades",
               "magicavoxel",
@@ -16039,11 +16039,11 @@
             "id": 54325713,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-26T16:23:43Z",
-            "open_issues": 77,
+            "last_commit": "2026-11-29T07:40:28Z",
+            "open_issues": 76,
             "owner": "rbfx",
             "repo": "rbfx",
-            "stars": 1055,
+            "stars": 1056,
             "topics": [
               "3d-engine",
               "3d-graphics",
@@ -16107,7 +16107,7 @@
             "open_issues": 20,
             "owner": "RobLoach",
             "repo": "raylib-cpp",
-            "stars": 982,
+            "stars": 981,
             "topics": [
               "raylib"
             ]
@@ -16377,7 +16377,7 @@
             "id": 117341391,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-24T06:20:57Z",
+            "last_commit": "2026-11-28T15:11:19Z",
             "open_issues": 24,
             "owner": "thunder-engine",
             "repo": "thunder",
@@ -16562,6 +16562,41 @@
         },
         {
           "node_type": "item",
+          "title": "megaglest-source",
+          "description": "MegaGlest real-time strategy game engine (cross-platform, 3-d)",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "MegaGlest real-time strategy game engine (cross-platform, 3-d)",
+            "homepage": "http://megaglest.org/",
+            "id": 14698558,
+            "language": "C++",
+            "license": null,
+            "last_commit": "2026-06-29T02:23:25Z",
+            "open_issues": 72,
+            "owner": "MegaGlest",
+            "repo": "megaglest-source",
+            "stars": 421,
+            "topics": [
+              "cross-platform",
+              "free-software",
+              "game",
+              "game-engine",
+              "linux",
+              "macos",
+              "megaglest",
+              "open-source",
+              "real-time",
+              "rts",
+              "strategy",
+              "strategy-game",
+              "windows"
+            ]
+          },
+          "first_seen": "2026-08-28T14:23:32.046Z"
+        },
+        {
+          "node_type": "item",
           "title": "BlueshiftEngine",
           "description": "Blueshift is a cross-platform 3D game engine implemented in C++. it's free, open-source, and works on Windows, macOS, iOS, and Android. The project is currently in an early stage of development.",
           "children": [],
@@ -16592,41 +16627,6 @@
         },
         {
           "node_type": "item",
-          "title": "megaglest-source",
-          "description": "MegaGlest real-time strategy game engine (cross-platform, 3-d)",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "MegaGlest real-time strategy game engine (cross-platform, 3-d)",
-            "homepage": "http://megaglest.org/",
-            "id": 14698558,
-            "language": "C++",
-            "license": null,
-            "last_commit": "2026-06-29T02:23:25Z",
-            "open_issues": 72,
-            "owner": "MegaGlest",
-            "repo": "megaglest-source",
-            "stars": 420,
-            "topics": [
-              "cross-platform",
-              "free-software",
-              "game",
-              "game-engine",
-              "linux",
-              "macos",
-              "megaglest",
-              "open-source",
-              "real-time",
-              "rts",
-              "strategy",
-              "strategy-game",
-              "windows"
-            ]
-          },
-          "first_seen": "2026-08-28T14:23:32.046Z"
-        },
-        {
-          "node_type": "item",
           "title": "Daemon",
           "description": "The Dæmon game engine. With some bits of ioq3 and XreaL.",
           "children": [],
@@ -16637,7 +16637,7 @@
             "id": 32127090,
             "language": "C++",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-26T09:24:01Z",
+            "last_commit": "2026-11-29T04:23:55Z",
             "open_issues": 291,
             "owner": "DaemonEngine",
             "repo": "Daemon",
@@ -16852,11 +16852,11 @@
             "id": 1313517,
             "language": "C++",
             "license": "Zlib",
-            "last_commit": "2026-11-27T15:28:59Z",
+            "last_commit": "2026-11-28T17:58:56Z",
             "open_issues": 6,
             "owner": "jhasse",
             "repo": "jngl",
-            "stars": 322,
+            "stars": 323,
             "topics": [
               "android",
               "cross-platform",
@@ -16913,7 +16913,7 @@
             "id": 20043757,
             "language": "C++",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-21T21:00:49Z",
+            "last_commit": "2026-11-29T00:03:04Z",
             "open_issues": 92,
             "owner": "WohlSoft",
             "repo": "Moondust-Project",
@@ -16968,7 +16968,7 @@
             "id": 16499716,
             "language": "C++",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-28T10:00:54Z",
+            "last_commit": "2026-11-29T09:11:41Z",
             "open_issues": 220,
             "owner": "team-eternity",
             "repo": "eternity",
@@ -17342,8 +17342,8 @@
             "id": 97219629,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-28T09:40:21Z",
-            "open_issues": 2,
+            "last_commit": "2026-11-29T10:10:43Z",
+            "open_issues": 6,
             "owner": "darglein",
             "repo": "saiga",
             "stars": 133,
@@ -17384,7 +17384,7 @@
             "id": 101754475,
             "language": "C++",
             "license": null,
-            "last_commit": "2026-11-27T16:19:51Z",
+            "last_commit": "2026-11-28T15:16:22Z",
             "open_issues": 11,
             "owner": "fallahn",
             "repo": "crogine",
@@ -17479,7 +17479,7 @@
             "open_issues": 3,
             "owner": "Lectem",
             "repo": "Worldstone",
-            "stars": 82,
+            "stars": 81,
             "topics": []
           },
           "first_seen": "2026-08-28T14:23:32.046Z"
@@ -18289,7 +18289,7 @@
             "id": 1204953576,
             "language": "C",
             "license": "MIT",
-            "last_commit": "2026-11-26T13:16:57Z",
+            "last_commit": "2026-11-28T21:07:06Z",
             "open_issues": 0,
             "owner": "marciovmf",
             "repo": "ldk",
@@ -18696,7 +18696,7 @@
                 "open_issues": 19,
                 "owner": "Unity-Technologies",
                 "repo": "UnityCsReference",
-                "stars": 13091,
+                "stars": 13092,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -18717,7 +18717,7 @@
                 "open_issues": 37,
                 "owner": "sebastianstarke",
                 "repo": "AI4Animation",
-                "stars": 8941,
+                "stars": 8942,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -18734,7 +18734,7 @@
                 "id": 125612271,
                 "language": "C#",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T23:08:03Z",
+                "last_commit": "2026-11-28T23:07:38Z",
                 "open_issues": 67,
                 "owner": "Unity-Technologies",
                 "repo": "EntityComponentSystemSamples",
@@ -19150,7 +19150,7 @@
                 "open_issues": 0,
                 "owner": "keijiro",
                 "repo": "TestbedHDRP",
-                "stars": 1238,
+                "stars": 1239,
                 "topics": [
                   "graphics",
                   "hdrp",
@@ -19539,7 +19539,7 @@
                 "open_issues": 10,
                 "owner": "talecrafter",
                 "repo": "AnimationImporter",
-                "stars": 622,
+                "stars": 623,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -20344,7 +20344,7 @@
                 "open_issues": 15,
                 "owner": "ictusbrucks",
                 "repo": "ImpostorBaker",
-                "stars": 544,
+                "stars": 546,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -20451,11 +20451,11 @@
                 "id": 6520784,
                 "language": "C++",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-28T04:17:22Z",
-                "open_issues": 1071,
+                "last_commit": "2026-11-29T10:04:33Z",
+                "open_issues": 1073,
                 "owner": "RPCS3",
                 "repo": "rpcs3",
-                "stars": 20539,
+                "stars": 20540,
                 "topics": [
                   "assembly-language",
                   "c",
@@ -20483,11 +20483,11 @@
                 "id": 15379620,
                 "language": "C++",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T08:10:08Z",
-                "open_issues": 811,
+                "last_commit": "2026-11-29T08:22:17Z",
+                "open_issues": 814,
                 "owner": "PCSX2",
                 "repo": "pcsx2",
-                "stars": 16179,
+                "stars": 16182,
                 "topics": [
                   "cpp",
                   "emulation",
@@ -20510,11 +20510,11 @@
                 "id": 6486826,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T15:03:16Z",
-                "open_issues": 736,
+                "last_commit": "2026-11-28T21:46:36Z",
+                "open_issues": 739,
                 "owner": "hrydgard",
                 "repo": "ppsspp",
-                "stars": 15016,
+                "stars": 15018,
                 "topics": [
                   "emulators",
                   "ppsspp",
@@ -20535,11 +20535,11 @@
                 "id": 689344,
                 "language": "C",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T00:59:15Z",
-                "open_issues": 2972,
+                "last_commit": "2026-11-29T02:32:21Z",
+                "open_issues": 2966,
                 "owner": "libretro",
                 "repo": "RetroArch",
-                "stars": 14735,
+                "stars": 14738,
                 "topics": [
                   "c",
                   "libretro",
@@ -20585,7 +20585,7 @@
                 "open_issues": 4,
                 "owner": "drhelius",
                 "repo": "Gearboy",
-                "stars": 1234,
+                "stars": 1235,
                 "topics": [
                   "bsd",
                   "emulation",
@@ -20618,11 +20618,11 @@
                 "id": 161444705,
                 "language": "C++",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-27T13:33:42Z",
-                "open_issues": 82,
+                "last_commit": "2026-11-29T06:17:23Z",
+                "open_issues": 91,
                 "owner": "pcsx-redux",
                 "repo": "pcsx-redux",
-                "stars": 1049,
+                "stars": 1050,
                 "topics": [
                   "playstation-emulator"
                 ]
@@ -20738,7 +20738,7 @@
             "open_issues": 36,
             "owner": "Experience-Monks",
             "repo": "math-as-code",
-            "stars": 15507,
+            "stars": 15508,
             "topics": []
           },
           "first_seen": "2026-08-28T14:23:32.046Z"
@@ -20811,7 +20811,7 @@
             "open_issues": 139,
             "owner": "simd-everywhere",
             "repo": "simde",
-            "stars": 3157,
+            "stars": 3156,
             "topics": [
               "altivec",
               "arm",
@@ -20871,7 +20871,7 @@
             "language": "C++",
             "license": "MIT",
             "last_commit": "2026-11-27T19:29:55Z",
-            "open_issues": 27,
+            "open_issues": 28,
             "owner": "ermig1979",
             "repo": "Simd",
             "stars": 2279,
@@ -20934,7 +20934,7 @@
             "open_issues": 0,
             "owner": "codeplea",
             "repo": "tinyexpr",
-            "stars": 1940,
+            "stars": 1941,
             "topics": [
               "c",
               "calculator",
@@ -20989,11 +20989,11 @@
             "id": 145692046,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-28T10:18:22Z",
-            "open_issues": 34,
+            "last_commit": "2026-11-29T10:07:53Z",
+            "open_issues": 33,
             "owner": "mpusz",
             "repo": "mp-units",
-            "stars": 1504,
+            "stars": 1506,
             "topics": [
               "cmake",
               "conan",
@@ -21035,7 +21035,7 @@
             "open_issues": 4,
             "owner": "vectorclass",
             "repo": "version2",
-            "stars": 1493,
+            "stars": 1494,
             "topics": []
           },
           "first_seen": "2026-08-28T14:23:32.046Z"
@@ -21149,8 +21149,8 @@
             "id": 155649584,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-28T01:42:58Z",
-            "open_issues": 14,
+            "last_commit": "2026-11-29T03:09:31Z",
+            "open_issues": 15,
             "owner": "nfrechette",
             "repo": "rtm",
             "stars": 809,
@@ -21231,7 +21231,7 @@
             "open_issues": 0,
             "owner": "google",
             "repo": "spherical-harmonics",
-            "stars": 555,
+            "stars": 554,
             "topics": []
           },
           "first_seen": "2026-08-28T14:23:32.046Z"
@@ -21515,7 +21515,7 @@
             "open_issues": 6,
             "owner": "Themaister",
             "repo": "muFFT",
-            "stars": 201,
+            "stars": 202,
             "topics": []
           },
           "first_seen": "2026-08-28T14:23:32.046Z"
@@ -22054,10 +22054,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T01:10:13Z",
-                "open_issues": 394,
+                "open_issues": 396,
                 "owner": "meta",
                 "repo": "zstd",
-                "stars": 28365,
+                "stars": 28376,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -22074,11 +22074,11 @@
                 "id": 47409672,
                 "language": "C",
                 "license": null,
-                "last_commit": "2026-11-28T07:57:12Z",
-                "open_issues": 17,
+                "last_commit": "2026-11-29T07:14:13Z",
+                "open_issues": 13,
                 "owner": "hashcat",
                 "repo": "hashcat",
-                "stars": 27442,
+                "stars": 27434,
                 "topics": [
                   "c",
                   "cracking",
@@ -22104,11 +22104,11 @@
                 "id": 18106269,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T06:11:43Z",
-                "open_issues": 39,
+                "last_commit": "2026-11-29T07:28:04Z",
+                "open_issues": 40,
                 "owner": "lz4",
                 "repo": "lz4",
-                "stars": 12883,
+                "stars": 12900,
                 "topics": [
                   "c",
                   "compression",
@@ -22159,10 +22159,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T05:39:58Z",
-                "open_issues": 209,
+                "open_issues": 211,
                 "owner": "madler",
                 "repo": "zlib",
-                "stars": 7269,
+                "stars": 7276,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -22204,7 +22204,7 @@
                 "open_issues": 341,
                 "owner": "cisco",
                 "repo": "openh264",
-                "stars": 6182,
+                "stars": 6184,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -22314,10 +22314,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T21:48:53Z",
-                "open_issues": 258,
+                "open_issues": 259,
                 "owner": "pnggroup",
                 "repo": "libpng",
-                "stars": 1683,
+                "stars": 1684,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -22369,7 +22369,7 @@
                 "language": "C",
                 "license": "MIT",
                 "last_commit": "2026-11-20T12:13:21Z",
-                "open_issues": 1,
+                "open_issues": 4,
                 "owner": "kuba--",
                 "repo": "zip",
                 "stars": 1619,
@@ -22418,7 +22418,7 @@
                 "language": "C++",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T15:12:18Z",
-                "open_issues": 15,
+                "open_issues": 16,
                 "owner": "fast-pack",
                 "repo": "FastPFOR",
                 "stars": 980,
@@ -22488,7 +22488,7 @@
                 "open_issues": 3,
                 "owner": "inikep",
                 "repo": "lizard",
-                "stars": 714,
+                "stars": 715,
                 "topics": [
                   "brotli",
                   "compression",
@@ -23347,10 +23347,10 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2026-04-07T11:38:35Z",
-                "open_issues": 134,
+                "open_issues": 135,
                 "owner": "g-truc",
                 "repo": "glm",
-                "stars": 11325,
+                "stars": 11327,
                 "topics": [
                   "cpp",
                   "cpp-library",
@@ -23384,7 +23384,7 @@
                 "open_issues": 76,
                 "owner": "recp",
                 "repo": "cglm",
-                "stars": 3064,
+                "stars": 3063,
                 "topics": [
                   "3d",
                   "3d-math",
@@ -23422,7 +23422,7 @@
                 "id": 52121329,
                 "language": "C++",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-26T16:00:28Z",
+                "last_commit": "2026-11-29T08:36:40Z",
                 "open_issues": 58,
                 "owner": "xtensor-stack",
                 "repo": "xsimd",
@@ -23458,7 +23458,7 @@
                 "id": 52121329,
                 "language": "C++",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-26T16:00:28Z",
+                "last_commit": "2026-11-29T08:36:40Z",
                 "open_issues": 58,
                 "owner": "xtensor-stack",
                 "repo": "xsimd",
@@ -23519,7 +23519,7 @@
                 "open_issues": 6,
                 "owner": "HandmadeMath",
                 "repo": "HandmadeMath",
-                "stars": 1619,
+                "stars": 1620,
                 "topics": [
                   "game-development",
                   "graphics",
@@ -23589,7 +23589,7 @@
                 "open_issues": 20,
                 "owner": "datenwolf",
                 "repo": "linmath.h",
-                "stars": 1069,
+                "stars": 1068,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -23631,7 +23631,7 @@
                 "open_issues": 27,
                 "owner": "juj",
                 "repo": "MathGeoLib",
-                "stars": 734,
+                "stars": 735,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -23643,7 +23643,7 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "Portable wrapper for SIMD and vector instructions written in C++11. Compatible with NEON, SSE, AVX, AVX-512 and SVE (length specific).",
+                "description": "Portable wrapper for SIMD and vector instructions in C11/C++11. Compatible with NEON, SSE, AVX, AVX-512, SVE (length specific) and RVV 1.0 (lenght specific).",
                 "homepage": null,
                 "id": 95239416,
                 "language": "C++",
@@ -23658,6 +23658,7 @@
                   "avx-512",
                   "neon",
                   "portable",
+                  "rvv",
                   "simd",
                   "sse",
                   "sve",
@@ -23866,11 +23867,11 @@
                 "id": 648332,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T08:19:38Z",
+                "last_commit": "2026-11-29T09:38:05Z",
                 "open_issues": 664,
                 "owner": "assimp",
                 "repo": "assimp",
-                "stars": 13345,
+                "stars": 13346,
                 "topics": [
                   "3mf",
                   "android",
@@ -23907,11 +23908,11 @@
                 "id": 67768325,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-25T18:34:35Z",
+                "last_commit": "2026-11-29T00:55:16Z",
                 "open_issues": 6,
                 "owner": "zeux",
                 "repo": "meshoptimizer",
-                "stars": 8965,
+                "stars": 8972,
                 "topics": [
                   "compression",
                   "gltf",
@@ -23936,10 +23937,10 @@
                 "language": "C++",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-16T19:45:47Z",
-                "open_issues": 174,
+                "open_issues": 177,
                 "owner": "google",
                 "repo": "draco",
-                "stars": 7571,
+                "stars": 7570,
                 "topics": [
                   "3d-graphics",
                   "compression",
@@ -23986,7 +23987,7 @@
                 "open_issues": 152,
                 "owner": "libigl",
                 "repo": "libigl",
-                "stars": 5137,
+                "stars": 5136,
                 "topics": [
                   "geometry-processing"
                 ]
@@ -24009,7 +24010,7 @@
                 "open_issues": 50,
                 "owner": "jpcy",
                 "repo": "xatlas",
-                "stars": 2632,
+                "stars": 2633,
                 "topics": [
                   "lightmap",
                   "mesh",
@@ -24053,7 +24054,7 @@
                 "id": 159520915,
                 "language": "C++",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T10:23:26Z",
+                "last_commit": "2026-11-29T10:03:29Z",
                 "open_issues": 1,
                 "owner": "LiangliangNan",
                 "repo": "Easy3D",
@@ -24095,7 +24096,7 @@
                 "open_issues": 17,
                 "owner": "pmp-library",
                 "repo": "pmp-library",
-                "stars": 1514,
+                "stars": 1515,
                 "topics": [
                   "c-plus-plus",
                   "curvature",
@@ -24129,7 +24130,7 @@
                 "language": "C++",
                 "license": "MPL-2.0",
                 "last_commit": "2026-11-26T20:33:00Z",
-                "open_issues": 1,
+                "open_issues": 2,
                 "owner": "artem-ogre",
                 "repo": "CDT",
                 "stars": 1482,
@@ -24242,7 +24243,7 @@
                 "open_issues": 21,
                 "owner": "hjwdzh",
                 "repo": "QuadriFlow",
-                "stars": 885,
+                "stars": 886,
                 "topics": [
                   "geometry",
                   "quad",
@@ -24286,8 +24287,8 @@
                 "id": 443066535,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T09:39:32Z",
-                "open_issues": 39,
+                "last_commit": "2026-11-29T10:13:41Z",
+                "open_issues": 38,
                 "owner": "MeshInspector",
                 "repo": "MeshLib",
                 "stars": 848,
@@ -24836,7 +24837,7 @@
                 "open_issues": 32,
                 "owner": "Auburn",
                 "repo": "FastNoiseLite",
-                "stars": 3570,
+                "stars": 3572,
                 "topics": [
                   "cellular-noise",
                   "cubic-noise",
@@ -24877,7 +24878,7 @@
                 "open_issues": 59,
                 "owner": "RenderKit",
                 "repo": "oidn",
-                "stars": 2130,
+                "stars": 2131,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -25355,7 +25356,7 @@
             "open_issues": 4,
             "owner": "ssloy",
             "repo": "tinyrenderer",
-            "stars": 24591,
+            "stars": 24592,
             "topics": [
               "3d",
               "3d-graphics",
@@ -25397,7 +25398,7 @@
             "open_issues": 280,
             "owner": "KhronosGroup",
             "repo": "glTF",
-            "stars": 7909,
+            "stars": 7910,
             "topics": []
           },
           "first_seen": "2026-08-28T14:23:32.046Z"
@@ -25418,7 +25419,7 @@
             "open_issues": 1007,
             "owner": "PixarAnimationStudios",
             "repo": "OpenUSD",
-            "stars": 7683,
+            "stars": 7681,
             "topics": []
           },
           "first_seen": "2026-08-28T14:23:32.046Z"
@@ -25782,7 +25783,7 @@
             "open_issues": 0,
             "owner": "kosua20",
             "repo": "Rendu",
-            "stars": 562,
+            "stars": 561,
             "topics": [
               "computer-graphics",
               "gpu",
@@ -25935,7 +25936,7 @@
             "open_issues": 24,
             "owner": "GPUOpen-LibrariesAndSDKs",
             "repo": "AGS_SDK",
-            "stars": 308,
+            "stars": 306,
             "topics": []
           },
           "first_seen": "2026-08-28T14:23:32.046Z"
@@ -26610,7 +26611,7 @@
                 "open_issues": 68,
                 "owner": "bkaradzic",
                 "repo": "bgfx",
-                "stars": 17681,
+                "stars": 17685,
                 "topics": [
                   "d3d11",
                   "d3d12",
@@ -26646,7 +26647,7 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T10:58:30Z",
-                "open_issues": 76,
+                "open_issues": 75,
                 "owner": "mosra",
                 "repo": "magnum",
                 "stars": 5239,
@@ -26691,7 +26692,7 @@
                 "open_issues": 1,
                 "owner": "LukasBanana",
                 "repo": "LLGL",
-                "stars": 2654,
+                "stars": 2655,
                 "topics": [
                   "d3d11",
                   "d3d12",
@@ -26741,7 +26742,7 @@
                 "open_issues": 12,
                 "owner": "jdryg",
                 "repo": "vg-renderer",
-                "stars": 646,
+                "stars": 645,
                 "topics": [
                   "vector-graphics"
                 ]
@@ -27103,7 +27104,7 @@
                 "open_issues": 172,
                 "owner": "JoeyDeVries",
                 "repo": "LearnOpenGL",
-                "stars": 12706,
+                "stars": 12709,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -27161,7 +27162,7 @@
                 "id": 23355681,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T04:27:48Z",
+                "last_commit": "2026-11-29T08:43:42Z",
                 "open_issues": 9,
                 "owner": "google",
                 "repo": "angle",
@@ -27254,7 +27255,7 @@
                 "open_issues": 30,
                 "owner": "paroj",
                 "repo": "gltut",
-                "stars": 1855,
+                "stars": 1854,
                 "topics": [
                   "opengl",
                   "tutorial"
@@ -27304,7 +27305,7 @@
                 "open_issues": 8,
                 "owner": "Angelo1211",
                 "repo": "HybridRenderingEngine",
-                "stars": 1607,
+                "stars": 1608,
                 "topics": [
                   "3d-graphics",
                   "c-plus-plus",
@@ -27395,7 +27396,7 @@
                 "id": 128689753,
                 "language": "C++",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T05:15:10Z",
+                "last_commit": "2026-11-29T09:58:14Z",
                 "open_issues": 0,
                 "owner": "fegennari",
                 "repo": "3DWorld",
@@ -27951,7 +27952,7 @@
                 "open_issues": 4,
                 "owner": "jamriska",
                 "repo": "styleblit",
-                "stars": 175,
+                "stars": 176,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -28557,7 +28558,7 @@
                     "open_issues": 155,
                     "owner": "SFML",
                     "repo": "SFML",
-                    "stars": 12128,
+                    "stars": 12127,
                     "topics": [
                       "audio",
                       "c-plus-plus",
@@ -28589,7 +28590,7 @@
                     "open_issues": 31,
                     "owner": "SFML",
                     "repo": "imgui-sfml",
-                    "stars": 1374,
+                    "stars": 1373,
                     "topics": [
                       "binding",
                       "gui",
@@ -28613,7 +28614,7 @@
                     "language": "C++",
                     "license": "Zlib",
                     "last_commit": "2026-11-17T18:32:36Z",
-                    "open_issues": 9,
+                    "open_issues": 10,
                     "owner": "texus",
                     "repo": "TGUI",
                     "stars": 1086,
@@ -29048,7 +29049,7 @@
                 "open_issues": 15,
                 "owner": "SaschaWillems",
                 "repo": "Vulkan",
-                "stars": 12229,
+                "stars": 12230,
                 "topics": [
                   "glsl",
                   "hlsl",
@@ -29075,7 +29076,7 @@
                 "open_issues": 405,
                 "owner": "KhronosGroup",
                 "repo": "MoltenVK",
-                "stars": 5943,
+                "stars": 5947,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -29169,10 +29170,10 @@
                 "language": "JavaScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-25T16:29:44Z",
-                "open_issues": 399,
+                "open_issues": 400,
                 "owner": "KhronosGroup",
                 "repo": "Vulkan-Docs",
-                "stars": 3380,
+                "stars": 3379,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -29233,11 +29234,11 @@
                 "id": 148609004,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-27T15:24:53Z",
-                "open_issues": 32,
+                "last_commit": "2026-11-28T10:46:55Z",
+                "open_issues": 31,
                 "owner": "vsg-dev",
                 "repo": "VulkanSceneGraph",
-                "stars": 1843,
+                "stars": 1845,
                 "topics": [
                   "android",
                   "best-practices",
@@ -29320,7 +29321,7 @@
                 "open_issues": 2,
                 "owner": "SaschaWillems",
                 "repo": "Vulkan-glTF-PBR",
-                "stars": 1202,
+                "stars": 1201,
                 "topics": [
                   "gltf",
                   "gltf2",
@@ -29528,7 +29529,7 @@
                 "id": 115539227,
                 "language": "C",
                 "license": "MIT",
-                "last_commit": "2026-11-27T11:27:43Z",
+                "last_commit": "2026-11-29T04:26:24Z",
                 "open_issues": 35,
                 "owner": "jpbruyere",
                 "repo": "vkvg",
@@ -29563,7 +29564,7 @@
                 "open_issues": 41,
                 "owner": "ValveSoftware",
                 "repo": "Fossilize",
-                "stars": 800,
+                "stars": 801,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -29638,7 +29639,7 @@
                 "open_issues": 39,
                 "owner": "google",
                 "repo": "clspv",
-                "stars": 740,
+                "stars": 741,
                 "topics": [
                   "opencl",
                   "spir",
@@ -29838,7 +29839,7 @@
                 "open_issues": 25,
                 "owner": "SaschaWillems",
                 "repo": "VulkanCapsViewer",
-                "stars": 448,
+                "stars": 449,
                 "topics": [
                   "vulkan",
                   "vulkan-api"
@@ -31125,7 +31126,7 @@
                 "open_issues": 113,
                 "owner": "microsoft",
                 "repo": "DirectX-Graphics-Samples",
-                "stars": 6890,
+                "stars": 6889,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -31146,7 +31147,7 @@
                 "open_issues": 789,
                 "owner": "microsoft",
                 "repo": "DirectXShaderCompiler",
-                "stars": 3707,
+                "stars": 3709,
                 "topics": [
                   "directx-shader-compiler",
                   "dxil",
@@ -31172,7 +31173,7 @@
                 "open_issues": 51,
                 "owner": "microsoft",
                 "repo": "DirectXTex",
-                "stars": 2188,
+                "stars": 2190,
                 "topics": [
                   "cpp",
                   "cpp-library",
@@ -31224,8 +31225,8 @@
                 "id": 81271358,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T07:43:14Z",
-                "open_issues": 110,
+                "last_commit": "2026-11-28T22:45:50Z",
+                "open_issues": 108,
                 "owner": "elishacloud",
                 "repo": "dxwrapper",
                 "stars": 2076,
@@ -31270,7 +31271,7 @@
                 "open_issues": 28,
                 "owner": "d3dcoder",
                 "repo": "d3d12book",
-                "stars": 1732,
+                "stars": 1733,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -31291,7 +31292,7 @@
                 "open_issues": 12,
                 "owner": "iryoku",
                 "repo": "smaa",
-                "stars": 1147,
+                "stars": 1148,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -31799,7 +31800,7 @@
                 "open_issues": 18,
                 "owner": "lettier",
                 "repo": "3d-game-shaders-for-beginners",
-                "stars": 20145,
+                "stars": 20165,
                 "topics": [
                   "3d",
                   "3d-graphics",
@@ -31841,7 +31842,7 @@
                 "open_issues": 72,
                 "owner": "patriciogonzalezvivo",
                 "repo": "thebookofshaders",
-                "stars": 7089,
+                "stars": 7088,
                 "topics": [
                   "book",
                   "fragment-shader",
@@ -31869,11 +31870,11 @@
                 "id": 93882897,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T21:21:23Z",
-                "open_issues": 2143,
+                "last_commit": "2026-11-29T09:11:41Z",
+                "open_issues": 2163,
                 "owner": "shader-slang",
                 "repo": "slang",
-                "stars": 5841,
+                "stars": 5846,
                 "topics": [
                   "cuda",
                   "d3d12",
@@ -31897,8 +31898,8 @@
                 "id": 61246596,
                 "language": "C++",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-27T02:20:34Z",
-                "open_issues": 10,
+                "last_commit": "2026-11-29T02:31:56Z",
+                "open_issues": 9,
                 "owner": "crosire",
                 "repo": "reshade",
                 "stars": 5710,
@@ -31937,7 +31938,7 @@
                 "open_issues": 69,
                 "owner": "patriciogonzalezvivo",
                 "repo": "glslViewer",
-                "stars": 5363,
+                "stars": 5365,
                 "topics": [
                   "c",
                   "c-plus-plus",
@@ -32012,7 +32013,7 @@
                 "open_issues": 374,
                 "owner": "KhronosGroup",
                 "repo": "glslang",
-                "stars": 3623,
+                "stars": 3626,
                 "topics": [
                   "compiler",
                   "essl",
@@ -32040,10 +32041,10 @@
                 "language": "GLSL",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T16:36:30Z",
-                "open_issues": 158,
+                "open_issues": 160,
                 "owner": "KhronosGroup",
                 "repo": "SPIRV-Cross",
-                "stars": 2566,
+                "stars": 2565,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -32371,7 +32372,7 @@
                 "open_issues": 87,
                 "owner": "KhronosGroup",
                 "repo": "GLSL",
-                "stars": 467,
+                "stars": 468,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -33017,10 +33018,10 @@
                 "language": "C",
                 "license": "MIT",
                 "last_commit": "2026-11-27T15:36:24Z",
-                "open_issues": 230,
+                "open_issues": 233,
                 "owner": "lvgl",
                 "repo": "lvgl",
-                "stars": 25272,
+                "stars": 25281,
                 "topics": [
                   "arduino",
                   "c",
@@ -33099,7 +33100,7 @@
                 "open_issues": 236,
                 "owner": "vurtun",
                 "repo": "nuklear",
-                "stars": 13965,
+                "stars": 13964,
                 "topics": [
                   "c",
                   "c89",
@@ -33124,10 +33125,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T14:28:53Z",
-                "open_issues": 326,
+                "open_issues": 327,
                 "owner": "Immediate-Mode-UI",
                 "repo": "Nuklear",
-                "stars": 11539,
+                "stars": 11540,
                 "topics": [
                   "c",
                   "c89",
@@ -33158,7 +33159,7 @@
                 "open_issues": 250,
                 "owner": "andlabs",
                 "repo": "libui",
-                "stars": 10892,
+                "stars": 10891,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -33179,7 +33180,7 @@
                 "open_issues": 100,
                 "owner": "nodegui",
                 "repo": "nodegui",
-                "stars": 9236,
+                "stars": 9235,
                 "topics": [
                   "cross-platform",
                   "desktop",
@@ -33374,7 +33375,7 @@
                 "open_issues": 1,
                 "owner": "lc-soft",
                 "repo": "LCUI",
-                "stars": 4364,
+                "stars": 4363,
                 "topics": [
                   "c",
                   "cross-platform-gui",
@@ -33398,7 +33399,7 @@
                 "language": "C++",
                 "license": null,
                 "last_commit": "2026-11-24T02:31:17Z",
-                "open_issues": 9,
+                "open_issues": 10,
                 "owner": "cycfi",
                 "repo": "elements",
                 "stars": 3740,
@@ -33795,7 +33796,7 @@
                 "id": 115265223,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-26T18:15:08Z",
+                "last_commit": "2026-11-28T13:40:19Z",
                 "open_issues": 13,
                 "owner": "7thFACTOR",
                 "repo": "horus_ui",
@@ -33924,10 +33925,10 @@
                     "language": "C++",
                     "license": "MIT",
                     "last_commit": "2026-11-27T13:18:01Z",
-                    "open_issues": 1209,
+                    "open_issues": 1210,
                     "owner": "ocornut",
                     "repo": "imgui",
-                    "stars": 77277,
+                    "stars": 77282,
                     "topics": [
                       "api",
                       "cplusplus",
@@ -34077,8 +34078,8 @@
                     "id": 117348282,
                     "language": "C++",
                     "license": "MIT",
-                    "last_commit": "2026-04-18T23:01:41Z",
-                    "open_issues": 12,
+                    "last_commit": "2026-11-28T19:46:25Z",
+                    "open_issues": 11,
                     "owner": "aiekick",
                     "repo": "ImGuiFileDialog",
                     "stars": 1528,
@@ -34123,7 +34124,7 @@
                     "open_issues": 14,
                     "owner": "enkisoftware",
                     "repo": "imgui_markdown",
-                    "stars": 1352,
+                    "stars": 1353,
                     "topics": [
                       "dear-imgui",
                       "game-development",
@@ -34153,7 +34154,7 @@
                     "open_issues": 10,
                     "owner": "ocornut",
                     "repo": "imgui_club",
-                    "stars": 1151,
+                    "stars": 1150,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T14:23:32.046Z"
@@ -34197,7 +34198,7 @@
                     "open_issues": 9,
                     "owner": "AirGuanZ",
                     "repo": "imgui-filebrowser",
-                    "stars": 837,
+                    "stars": 838,
                     "topics": [
                       "dear-imgui",
                       "imgui",
@@ -34404,7 +34405,7 @@
                     "open_issues": 0,
                     "owner": "Raikiri",
                     "repo": "LegitProfiler",
-                    "stars": 312,
+                    "stars": 313,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T14:23:32.046Z"
@@ -34723,7 +34724,7 @@
                     "open_issues": 9,
                     "owner": "john-chapman",
                     "repo": "im3d",
-                    "stars": 1298,
+                    "stars": 1297,
                     "topics": [
                       "3d",
                       "debug",
@@ -34883,7 +34884,7 @@
                 "open_issues": 2077,
                 "owner": "aseprite",
                 "repo": "aseprite",
-                "stars": 41215,
+                "stars": 41228,
                 "topics": [
                   "animated-sprites",
                   "animation",
@@ -34920,7 +34921,7 @@
                 "open_issues": 29,
                 "owner": "guillaumeblanc",
                 "repo": "ozz-animation",
-                "stars": 3193,
+                "stars": 3200,
                 "topics": [
                   "animation",
                   "collada",
@@ -34980,7 +34981,7 @@
                 "id": 91615309,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-28T05:08:25Z",
+                "last_commit": "2026-11-28T20:59:49Z",
                 "open_issues": 50,
                 "owner": "nfrechette",
                 "repo": "acl",
@@ -35311,7 +35312,7 @@
                 "open_issues": 1000,
                 "owner": "BradLarson",
                 "repo": "GPUImage",
-                "stars": 20276,
+                "stars": 20275,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -35332,7 +35333,7 @@
                 "open_issues": 51,
                 "owner": "woltapp",
                 "repo": "blurhash",
-                "stars": 17088,
+                "stars": 17087,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -35353,7 +35354,7 @@
                 "open_issues": 107,
                 "owner": "mozilla",
                 "repo": "mozjpeg",
-                "stars": 5749,
+                "stars": 5750,
                 "topics": [
                   "image-optimization",
                   "jpeg-encoder",
@@ -35380,7 +35381,7 @@
                 "open_issues": 150,
                 "owner": "BinomialLLC",
                 "repo": "basis_universal",
-                "stars": 3157,
+                "stars": 3158,
                 "topics": [
                   "compression",
                   "dds",
@@ -35433,7 +35434,7 @@
                 "open_issues": 142,
                 "owner": "memononen",
                 "repo": "nanosvg",
-                "stars": 2042,
+                "stars": 2043,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -35536,7 +35537,7 @@
                 "id": 23400110,
                 "language": "C",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-26T02:56:02Z",
+                "last_commit": "2026-11-29T04:23:19Z",
                 "open_issues": 0,
                 "owner": "syoyo",
                 "repo": "tinyexr",
@@ -35587,11 +35588,11 @@
                 "id": 169188587,
                 "language": "C++",
                 "license": "ISC",
-                "last_commit": "2026-11-27T21:27:13Z",
+                "last_commit": "2026-11-29T08:14:22Z",
                 "open_issues": 36,
                 "owner": "bluescan",
                 "repo": "tacentview",
-                "stars": 602,
+                "stars": 603,
                 "topics": [
                   "astc",
                   "avif",
@@ -36030,10 +36031,10 @@
                 "language": "C++",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-25T07:40:17Z",
-                "open_issues": 200,
+                "open_issues": 201,
                 "owner": "google",
                 "repo": "filament",
-                "stars": 20809,
+                "stars": 20813,
                 "topics": [
                   "3d-graphics",
                   "android",
@@ -36068,7 +36069,7 @@
                 "open_issues": 16,
                 "owner": "ConfettiFX",
                 "repo": "The-Forge",
-                "stars": 5860,
+                "stars": 5865,
                 "topics": [
                   "android",
                   "directx",
@@ -36181,7 +36182,7 @@
                 "open_issues": 10,
                 "owner": "GPSnoopy",
                 "repo": "RayTracingInVulkan",
-                "stars": 1518,
+                "stars": 1519,
                 "topics": [
                   "ray-tracer",
                   "rtx",
@@ -36678,10 +36679,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-24T22:58:59Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "mackron",
                 "repo": "miniaudio",
-                "stars": 7712,
+                "stars": 7716,
                 "topics": [
                   "android",
                   "audio",
@@ -36744,11 +36745,11 @@
                 "id": 23277337,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T10:30:41Z",
+                "last_commit": "2026-11-29T08:49:03Z",
                 "open_issues": 303,
                 "owner": "kcat",
                 "repo": "openal-soft",
-                "stars": 2786,
+                "stars": 2785,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -36786,8 +36787,8 @@
                 "id": 129115663,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T20:01:09Z",
-                "open_issues": 375,
+                "last_commit": "2026-11-29T10:11:53Z",
+                "open_issues": 286,
                 "owner": "iPlug2",
                 "repo": "iPlug2",
                 "stars": 2457,
@@ -36893,7 +36894,7 @@
                 "open_issues": 27,
                 "owner": "lieff",
                 "repo": "minimp3",
-                "stars": 1994,
+                "stars": 1995,
                 "topics": [
                   "audio",
                   "codec",
@@ -37472,7 +37473,7 @@
                     "open_issues": 151,
                     "owner": "mozilla",
                     "repo": "DeepSpeech",
-                    "stars": 26773,
+                    "stars": 26772,
                     "topics": [
                       "deep-learning",
                       "deepspeech",
@@ -37555,7 +37556,7 @@
                     "open_issues": 20,
                     "owner": "thestk",
                     "repo": "stk",
-                    "stars": 1265,
+                    "stars": 1266,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T14:23:32.046Z"
@@ -37677,7 +37678,7 @@
                     "id": 42940022,
                     "language": "C++",
                     "license": "GPL-2.0",
-                    "last_commit": "2026-11-28T09:38:28Z",
+                    "last_commit": "2026-11-28T18:52:39Z",
                     "open_issues": 2,
                     "owner": "rncbc",
                     "repo": "synthv1",
@@ -37707,11 +37708,11 @@
                 "id": 1614410,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T09:20:10Z",
+                "last_commit": "2026-11-29T10:18:00Z",
                 "open_issues": 3,
                 "owner": "FFmpeg",
                 "repo": "FFmpeg",
-                "stars": 68309,
+                "stars": 68356,
                 "topics": [
                   "audio",
                   "c",
@@ -37744,11 +37745,11 @@
                 "id": 6201092,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-26T06:07:55Z",
-                "open_issues": 1203,
+                "last_commit": "2026-11-28T12:08:36Z",
+                "open_issues": 1202,
                 "owner": "mpv-player",
                 "repo": "mpv",
-                "stars": 38332,
+                "stars": 38346,
                 "topics": [
                   "audio",
                   "c",
@@ -37931,11 +37932,11 @@
                 "id": 32222044,
                 "language": "C",
                 "license": "MIT",
-                "last_commit": "2026-11-27T07:58:11Z",
+                "last_commit": "2026-11-29T07:18:43Z",
                 "open_issues": 11,
                 "owner": "erincatto",
                 "repo": "box2d",
-                "stars": 10524,
+                "stars": 10521,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -37977,7 +37978,7 @@
                 "open_issues": 5,
                 "owner": "erincatto",
                 "repo": "box2d-lite",
-                "stars": 1082,
+                "stars": 1081,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -37998,7 +37999,7 @@
                 "open_issues": 7,
                 "owner": "victorfisac",
                 "repo": "Physac",
-                "stars": 615,
+                "stars": 614,
                 "topics": [
                   "2d",
                   "2d-physics-engine",
@@ -38116,7 +38117,7 @@
                 "open_issues": 444,
                 "owner": "bulletphysics",
                 "repo": "bullet3",
-                "stars": 14912,
+                "stars": 14919,
                 "topics": [
                   "computer-animation",
                   "game-development",
@@ -38143,11 +38144,11 @@
                 "id": 395341383,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-28T09:52:16Z",
-                "open_issues": 16,
+                "last_commit": "2026-11-28T16:13:09Z",
+                "open_issues": 14,
                 "owner": "jrouwe",
                 "repo": "JoltPhysics",
-                "stars": 12521,
+                "stars": 12542,
                 "topics": [
                   "c-plus-plus",
                   "cpp",
@@ -38178,7 +38179,7 @@
                 "open_issues": 59,
                 "owner": "NVIDIAGameWorks",
                 "repo": "PhysX-3.4",
-                "stars": 2418,
+                "stars": 2419,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -38199,7 +38200,7 @@
                 "open_issues": 93,
                 "owner": "DanielChappuis",
                 "repo": "reactphysics3d",
-                "stars": 1776,
+                "stars": 1775,
                 "topics": [
                   "animation",
                   "collision",
@@ -38969,7 +38970,7 @@
             "id": 27889694,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T17:35:37Z",
+            "last_commit": "2026-11-28T17:35:15Z",
             "open_issues": 47,
             "owner": "meta",
             "repo": "wangle",
@@ -39045,7 +39046,7 @@
                 "id": 5909706,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-28T00:42:34Z",
+                "last_commit": "2026-11-29T02:26:46Z",
                 "open_issues": 2,
                 "owner": "yhirose",
                 "repo": "cpp-httplib",
@@ -39073,7 +39074,7 @@
                 "language": "C++",
                 "license": "BSD-3-Clause",
                 "last_commit": "2026-11-25T05:04:24Z",
-                "open_issues": 39,
+                "open_issues": 40,
                 "owner": "ValveSoftware",
                 "repo": "GameNetworkingSockets",
                 "stars": 10102,
@@ -39100,10 +39101,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-26T15:37:43Z",
-                "open_issues": 1786,
+                "open_issues": 1787,
                 "owner": "Mbed-TLS",
                 "repo": "mbedtls",
-                "stars": 7091,
+                "stars": 7095,
                 "topics": [
                   "crypto",
                   "cryptography-library",
@@ -39171,8 +39172,8 @@
                 "id": 8608254,
                 "language": "C++",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-28T03:22:04Z",
-                "open_issues": 203,
+                "last_commit": "2026-11-29T10:18:42Z",
+                "open_issues": 201,
                 "owner": "randombit",
                 "repo": "botan",
                 "stars": 3357,
@@ -39203,7 +39204,7 @@
                 "open_issues": 103,
                 "owner": "lsalzman",
                 "repo": "enet",
-                "stars": 3311,
+                "stars": 3312,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -39220,8 +39221,8 @@
                 "id": 24911519,
                 "language": "C++",
                 "license": "Unlicense",
-                "last_commit": "2026-11-28T02:05:07Z",
-                "open_issues": 66,
+                "last_commit": "2026-11-29T10:01:02Z",
+                "open_issues": 64,
                 "owner": "seladb",
                 "repo": "PcapPlusPlus",
                 "stars": 3178,
@@ -39889,11 +39890,11 @@
                 "id": 28449431,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T05:16:18Z",
-                "open_issues": 2807,
+                "last_commit": "2026-11-29T09:39:50Z",
+                "open_issues": 2812,
                 "owner": "scylladb",
                 "repo": "scylladb",
-                "stars": 15847,
+                "stars": 15854,
                 "topics": [
                   "c-plus-plus",
                   "cassandra",
@@ -39922,7 +39923,7 @@
                 "open_issues": 48,
                 "owner": "SRombauts",
                 "repo": "SQLiteCpp",
-                "stars": 2816,
+                "stars": 2818,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -39939,7 +39940,7 @@
                 "id": 76951323,
                 "language": "C++",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-26T12:59:43Z",
+                "last_commit": "2026-11-29T08:14:11Z",
                 "open_issues": 24,
                 "owner": "fnc12",
                 "repo": "sqlite_orm",
@@ -40097,10 +40098,10 @@
                 "language": "C++",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T14:24:20Z",
-                "open_issues": 1398,
+                "open_issues": 1397,
                 "owner": "grpc",
                 "repo": "grpc",
-                "stars": 45461,
+                "stars": 45466,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -40209,7 +40210,7 @@
                 "open_issues": 121,
                 "owner": "heroiclabs",
                 "repo": "nakama",
-                "stars": 13792,
+                "stars": 13791,
                 "topics": [
                   "backend",
                   "cpp",
@@ -40247,11 +40248,11 @@
                 "id": 5414488,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T23:56:18Z",
+                "last_commit": "2026-11-28T20:23:15Z",
                 "open_issues": 2,
                 "owner": "cesanta",
                 "repo": "mongoose",
-                "stars": 13158,
+                "stars": 13160,
                 "topics": [
                   "embedded",
                   "http",
@@ -40306,11 +40307,11 @@
                 "id": 113473682,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T04:08:00Z",
-                "open_issues": 57,
+                "last_commit": "2026-11-28T19:32:49Z",
+                "open_issues": 54,
                 "owner": "agones-dev",
                 "repo": "agones",
-                "stars": 7107,
+                "stars": 7108,
                 "topics": [
                   "agones",
                   "dedicated-game-servers",
@@ -40341,7 +40342,7 @@
                 "open_issues": 285,
                 "owner": "civetweb",
                 "repo": "civetweb",
-                "stars": 3483,
+                "stars": 3484,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -40721,10 +40722,10 @@
                 "language": "C++",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-26T17:22:14Z",
-                "open_issues": 487,
+                "open_issues": 489,
                 "owner": "tesseract-ocr",
                 "repo": "tesseract",
-                "stars": 77702,
+                "stars": 77710,
                 "topics": [
                   "hacktoberfest",
                   "lstm",
@@ -40753,7 +40754,7 @@
                 "open_issues": 1977,
                 "owner": "pjreddie",
                 "repo": "darknet",
-                "stars": 26524,
+                "stars": 26523,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -40771,10 +40772,10 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-26T15:11:17Z",
-                "open_issues": 1331,
+                "open_issues": 1333,
                 "owner": "Tencent",
                 "repo": "ncnn",
-                "stars": 24110,
+                "stars": 24113,
                 "topics": [
                   "android",
                   "arm-neon",
@@ -40813,7 +40814,7 @@
                 "language": "C++",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-18T22:35:20Z",
-                "open_issues": 718,
+                "open_issues": 722,
                 "owner": "NVIDIA",
                 "repo": "TensorRT",
                 "stars": 13488,
@@ -41259,7 +41260,7 @@
                 "open_issues": 137,
                 "owner": "recastnavigation",
                 "repo": "recastnavigation",
-                "stars": 8260,
+                "stars": 8271,
                 "topics": [
                   "ai",
                   "crowd-simulation",
@@ -41294,7 +41295,7 @@
                 "open_issues": 241,
                 "owner": "cartographer-project",
                 "repo": "cartographer",
-                "stars": 8023,
+                "stars": 8022,
                 "topics": [
                   "localization",
                   "mapping",
@@ -41518,11 +41519,11 @@
             "id": 169677297,
             "language": "V",
             "license": "MIT",
-            "last_commit": "2026-11-28T10:20:46Z",
-            "open_issues": 565,
+            "last_commit": "2026-11-29T10:03:30Z",
+            "open_issues": 582,
             "owner": "vlang",
             "repo": "v",
-            "stars": 38163,
+            "stars": 38164,
             "topics": [
               "compiler",
               "language",
@@ -41544,11 +41545,11 @@
             "id": 455600,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T17:36:25Z",
+            "last_commit": "2026-11-29T05:47:12Z",
             "open_issues": 564,
             "owner": "meta",
             "repo": "hhvm",
-            "stars": 18686,
+            "stars": 18689,
             "topics": [
               "hack",
               "hacklang",
@@ -41574,7 +41575,7 @@
             "open_issues": 146,
             "owner": "munificent",
             "repo": "craftinginterpreters",
-            "stars": 11193,
+            "stars": 11194,
             "topics": [
               "book",
               "bytecode",
@@ -41625,7 +41626,7 @@
             "language": "Wren",
             "license": "MIT",
             "last_commit": "2025-11-19T22:18:55Z",
-            "open_issues": 279,
+            "open_issues": 280,
             "owner": "wren-lang",
             "repo": "wren",
             "stars": 8195,
@@ -41675,7 +41676,7 @@
             "language": "Haxe",
             "license": "NOASSERTION",
             "last_commit": "2026-11-26T17:08:58Z",
-            "open_issues": 878,
+            "open_issues": 880,
             "owner": "HaxeFoundation",
             "repo": "haxe",
             "stars": 6967,
@@ -41708,7 +41709,7 @@
             "open_issues": 517,
             "owner": "swig",
             "repo": "swig",
-            "stars": 6338,
+            "stars": 6339,
             "topics": []
           },
           "first_seen": "2026-08-28T14:23:32.046Z"
@@ -41729,7 +41730,7 @@
             "open_issues": 349,
             "owner": "mono",
             "repo": "CppSharp",
-            "stars": 3410,
+            "stars": 3411,
             "topics": [
               "bindings",
               "bridge",
@@ -41841,7 +41842,7 @@
             "open_issues": 8,
             "owner": "ArkScript-lang",
             "repo": "Ark",
-            "stars": 747,
+            "stars": 748,
             "topics": [
               "ark",
               "arkscript",
@@ -41996,7 +41997,7 @@
                 "open_issues": 0,
                 "owner": "lua",
                 "repo": "lua",
-                "stars": 10487,
+                "stars": 10489,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -42017,7 +42018,7 @@
                 "open_issues": 314,
                 "owner": "ThePhD",
                 "repo": "sol2",
-                "stars": 5184,
+                "stars": 5185,
                 "topics": [
                   "android",
                   "clang",
@@ -42519,7 +42520,7 @@
                 "id": 38581626,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T07:29:53Z",
+                "last_commit": "2026-11-29T02:20:29Z",
                 "open_issues": 485,
                 "owner": "pybind",
                 "repo": "pybind11",
@@ -42613,11 +42614,11 @@
                 "id": 24420506,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T07:24:55Z",
+                "last_commit": "2026-11-29T06:33:54Z",
                 "open_issues": 32,
                 "owner": "v8",
                 "repo": "v8",
-                "stars": 25358,
+                "stars": 25359,
                 "topics": [
                   "compiler",
                   "interpreter",
@@ -42669,7 +42670,7 @@
                 "open_issues": 195,
                 "owner": "cesanta",
                 "repo": "mjs",
-                "stars": 2070,
+                "stars": 2071,
                 "topics": [
                   "embedded",
                   "esp32",
@@ -42697,7 +42698,7 @@
                 "open_issues": 30,
                 "owner": "dreamlayers",
                 "repo": "em-dosbox",
-                "stars": 1293,
+                "stars": 1292,
                 "topics": [
                   "dos",
                   "dosbox",
@@ -43128,7 +43129,7 @@
                 "open_issues": 12,
                 "owner": "skypjack",
                 "repo": "entt",
-                "stars": 13297,
+                "stars": 13298,
                 "topics": [
                   "architectural-patterns",
                   "cpp",
@@ -43167,10 +43168,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-25T00:53:39Z",
-                "open_issues": 65,
+                "open_issues": 67,
                 "owner": "SanderMertens",
                 "repo": "flecs",
-                "stars": 8867,
+                "stars": 8870,
                 "topics": [
                   "c99",
                   "cpp11",
@@ -43210,7 +43211,7 @@
                 "open_issues": 18,
                 "owner": "alecthomas",
                 "repo": "entityx",
-                "stars": 2343,
+                "stars": 2344,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -43536,7 +43537,7 @@
                 "open_issues": 360,
                 "owner": "CMU-Perceptual-Computing-Lab",
                 "repo": "openpose",
-                "stars": 34621,
+                "stars": 34620,
                 "topics": [
                   "caffe",
                   "computer-vision",
@@ -43578,7 +43579,7 @@
                 "open_issues": 86,
                 "owner": "OpenHMD",
                 "repo": "OpenHMD",
-                "stars": 1291,
+                "stars": 1292,
                 "topics": [
                   "driver",
                   "hmd",
@@ -43813,7 +43814,7 @@
                 "open_issues": 856,
                 "owner": "mapeditor",
                 "repo": "tiled",
-                "stars": 13100,
+                "stars": 13101,
                 "topics": [
                   "c-plus-plus",
                   "editor",
@@ -43936,7 +43937,7 @@
                 "open_issues": 8,
                 "owner": "rlguy",
                 "repo": "FantasyMapGenerator",
-                "stars": 755,
+                "stars": 756,
                 "topics": [
                   "erosion",
                   "map-generation",
@@ -43961,7 +43962,7 @@
                 "open_issues": 5,
                 "owner": "magnificus",
                 "repo": "Procedural-Cities",
-                "stars": 653,
+                "stars": 654,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -44187,11 +44188,11 @@
                 "id": 125098880,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T01:50:48Z",
-                "open_issues": 5289,
+                "last_commit": "2026-11-29T10:03:09Z",
+                "open_issues": 5290,
                 "owner": "ValveSoftware",
                 "repo": "Proton",
-                "stars": 33384,
+                "stars": 33391,
                 "topics": [
                   "proton"
                 ]
@@ -44211,10 +44212,10 @@
                 "language": "C#",
                 "license": "MIT",
                 "last_commit": "2026-11-18T20:41:10Z",
-                "open_issues": 639,
+                "open_issues": 641,
                 "owner": "JosefNemec",
                 "repo": "Playnite",
-                "stars": 14626,
+                "stars": 14631,
                 "topics": [
                   "csharp",
                   "gaming",
@@ -44240,7 +44241,7 @@
                 "open_issues": 115,
                 "owner": "ValveSoftware",
                 "repo": "steam-audio",
-                "stars": 3016,
+                "stars": 3020,
                 "topics": [
                   "spatial-audio",
                   "steam-audio",
@@ -44379,8 +44380,8 @@
                 "id": 44403028,
                 "language": "ActionScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T20:34:30Z",
-                "open_issues": 45,
+                "last_commit": "2026-11-29T01:15:45Z",
+                "open_issues": 44,
                 "owner": "TerryCavanagh",
                 "repo": "VVVVVV",
                 "stars": 8063,
@@ -44400,11 +44401,11 @@
                 "id": 32231207,
                 "language": "C++",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T06:44:38Z",
-                "open_issues": 888,
+                "last_commit": "2026-11-29T06:33:33Z",
+                "open_issues": 887,
                 "owner": "endless-sky",
                 "repo": "endless-sky",
-                "stars": 7764,
+                "stars": 7767,
                 "topics": [
                   "2d-game",
                   "adventure-game",
@@ -44446,7 +44447,7 @@
                 "open_issues": 96,
                 "owner": "CytopiaTeam",
                 "repo": "Cytopia",
-                "stars": 2189,
+                "stars": 2188,
                 "topics": [
                   "city-builder",
                   "pixel-art",
@@ -44608,11 +44609,11 @@
             "id": 724712,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T10:04:30Z",
-            "open_issues": 12625,
+            "last_commit": "2026-11-29T09:27:30Z",
+            "open_issues": 12627,
             "owner": "rust-lang",
             "repo": "rust",
-            "stars": 122454,
+            "stars": 122561,
             "topics": [
               "compiler",
               "language",
@@ -44633,11 +44634,11 @@
             "id": 21938243,
             "language": "Rust",
             "license": "CC0-1.0",
-            "last_commit": "2026-11-28T08:55:42Z",
+            "last_commit": "2026-11-29T09:32:02Z",
             "open_issues": 8,
             "owner": "rust-unofficial",
             "repo": "awesome-rust",
-            "stars": 60886,
+            "stars": 60909,
             "topics": [
               "awesome",
               "rust"
@@ -44661,7 +44662,7 @@
             "open_issues": 542,
             "owner": "iced-rs",
             "repo": "iced",
-            "stars": 32156,
+            "stars": 32162,
             "topics": [
               "elm",
               "graphics",
@@ -44690,10 +44691,10 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T14:50:59Z",
-            "open_issues": 1380,
+            "open_issues": 1401,
             "owner": "gfx-rs",
             "repo": "wgpu",
-            "stars": 18658,
+            "stars": 18661,
             "topics": [
               "d3d12",
               "gpu",
@@ -44719,11 +44720,11 @@
             "id": 41609775,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T18:26:43Z",
-            "open_issues": 189,
+            "last_commit": "2026-11-29T09:47:19Z",
+            "open_issues": 190,
             "owner": "diesel-rs",
             "repo": "diesel",
-            "stars": 14283,
+            "stars": 14288,
             "topics": [
               "mysql",
               "orm",
@@ -44778,7 +44779,7 @@
             "open_issues": 331,
             "owner": "gfx-rs",
             "repo": "gfx",
-            "stars": 5395,
+            "stars": 5394,
             "topics": [
               "dx11",
               "dx12",
@@ -44810,7 +44811,7 @@
             "open_issues": 88,
             "owner": "vulkano-rs",
             "repo": "vulkano",
-            "stars": 5199,
+            "stars": 5198,
             "topics": [
               "graphics-programming",
               "rust",
@@ -44837,7 +44838,7 @@
             "open_issues": 55,
             "owner": "ggez",
             "repo": "ggez",
-            "stars": 4725,
+            "stars": 4728,
             "topics": [
               "crates",
               "engine",
@@ -44987,8 +44988,8 @@
             "id": 83575374,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T00:22:11Z",
-            "open_issues": 474,
+            "last_commit": "2026-11-28T17:38:21Z",
+            "open_issues": 476,
             "owner": "rust-lang",
             "repo": "reference",
             "stars": 1567,
@@ -45501,11 +45502,11 @@
             "id": 54346799,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-27T19:07:13Z",
-            "open_issues": 3054,
+            "last_commit": "2026-11-29T05:16:42Z",
+            "open_issues": 3047,
             "owner": "public-apis",
             "repo": "public-apis",
-            "stars": 501872,
+            "stars": 502010,
             "topics": [
               "api",
               "apis",
@@ -45536,11 +45537,11 @@
             "id": 15111821,
             "language": "Go",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-28T10:07:28Z",
-            "open_issues": 3272,
+            "last_commit": "2026-11-29T09:12:49Z",
+            "open_issues": 3265,
             "owner": "grafana",
             "repo": "grafana",
-            "stars": 78223,
+            "stars": 78314,
             "topics": [
               "alerting",
               "analytics",
@@ -45577,7 +45578,7 @@
             "open_issues": 351,
             "owner": "NickeManarin",
             "repo": "ScreenToGif",
-            "stars": 28010,
+            "stars": 28012,
             "topics": [
               "editor",
               "gif",
@@ -45606,7 +45607,7 @@
             "open_issues": 11,
             "owner": "cjbarber",
             "repo": "ToolsOfTheTrade",
-            "stars": 17238,
+            "stars": 17239,
             "topics": []
           },
           "first_seen": "2026-08-28T14:23:32.046Z"
@@ -45623,11 +45624,11 @@
             "id": 63809205,
             "language": "Shell",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T18:58:52Z",
-            "open_issues": 942,
+            "last_commit": "2026-11-28T23:10:53Z",
+            "open_issues": 948,
             "owner": "google",
             "repo": "oss-fuzz",
-            "stars": 12992,
+            "stars": 12996,
             "topics": [
               "fuzz-testing",
               "fuzzing",
@@ -45655,7 +45656,7 @@
             "open_issues": 549,
             "owner": "google",
             "repo": "sanitizers",
-            "stars": 12539,
+            "stars": 12540,
             "topics": []
           },
           "first_seen": "2026-08-28T14:23:32.046Z"
@@ -45702,7 +45703,7 @@
             "open_issues": 142,
             "owner": "lucasg",
             "repo": "Dependencies",
-            "stars": 11971,
+            "stars": 11973,
             "topics": [
               "csharp",
               "dll",
@@ -45724,11 +45725,11 @@
             "id": 94530674,
             "language": "C",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T22:52:49Z",
-            "open_issues": 91,
+            "last_commit": "2026-11-29T01:29:46Z",
+            "open_issues": 92,
             "owner": "Syllo",
             "repo": "nvtop",
-            "stars": 11182,
+            "stars": 11181,
             "topics": [
               "adreno",
               "amd",
@@ -45783,7 +45784,7 @@
             "open_issues": 98,
             "owner": "LibreSprite",
             "repo": "LibreSprite",
-            "stars": 8879,
+            "stars": 8885,
             "topics": [
               "animation",
               "cplusplus",
@@ -45810,7 +45811,7 @@
             "language": "C++",
             "license": "NOASSERTION",
             "last_commit": "2026-11-26T04:13:12Z",
-            "open_issues": 236,
+            "open_issues": 237,
             "owner": "opentoonz",
             "repo": "opentoonz",
             "stars": 8398,
@@ -45834,7 +45835,7 @@
             "open_issues": 1015,
             "owner": "fontforge",
             "repo": "fontforge",
-            "stars": 8108,
+            "stars": 8110,
             "topics": []
           },
           "first_seen": "2026-08-28T14:23:32.046Z"
@@ -45851,11 +45852,11 @@
             "id": 143131,
             "language": "C++",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-28T08:55:00Z",
-            "open_issues": 234,
+            "last_commit": "2026-11-29T04:43:59Z",
+            "open_issues": 232,
             "owner": "cppcheck-opensource",
             "repo": "cppcheck",
-            "stars": 6810,
+            "stars": 6811,
             "topics": [
               "c",
               "c-plus-plus",
@@ -45879,11 +45880,11 @@
             "id": 52909975,
             "language": "C++",
             "license": "MPL-2.0",
-            "last_commit": "2026-11-28T09:14:48Z",
+            "last_commit": "2026-11-28T21:32:22Z",
             "open_issues": 15,
             "owner": "PlotJuggler",
             "repo": "PlotJuggler",
-            "stars": 6348,
+            "stars": 6351,
             "topics": [
               "chart",
               "csv",
@@ -45918,7 +45919,7 @@
             "open_issues": 566,
             "owner": "greenshot",
             "repo": "greenshot",
-            "stars": 5294,
+            "stars": 5296,
             "topics": [
               "hacktoberfest",
               "hacktoberfest2021"
@@ -45942,7 +45943,7 @@
             "open_issues": 131,
             "owner": "github",
             "repo": "training-kit",
-            "stars": 5171,
+            "stars": 5173,
             "topics": [
               "cheatsheet",
               "cheatsheets",
@@ -45968,11 +45969,11 @@
             "id": 37440338,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-26T17:54:36Z",
+            "last_commit": "2026-11-28T23:08:55Z",
             "open_issues": 240,
             "owner": "include-what-you-use",
             "repo": "include-what-you-use",
-            "stars": 4794,
+            "stars": 4793,
             "topics": []
           },
           "first_seen": "2026-08-28T14:23:32.046Z"
@@ -46021,7 +46022,7 @@
             "open_issues": 83,
             "owner": "nihui",
             "repo": "waifu2x-ncnn-vulkan",
-            "stars": 3520,
+            "stars": 3522,
             "topics": [
               "amd",
               "gpu",
@@ -46081,7 +46082,7 @@
             "open_issues": 170,
             "owner": "google",
             "repo": "shaderc",
-            "stars": 2202,
+            "stars": 2203,
             "topics": [
               "compiler",
               "glsl",
@@ -46112,7 +46113,7 @@
             "open_issues": 20,
             "owner": "Tom94",
             "repo": "tev",
-            "stars": 1460,
+            "stars": 1461,
             "topics": [
               "avif",
               "cicp",
@@ -46154,7 +46155,7 @@
             "open_issues": 1,
             "owner": "azagaya",
             "repo": "laigter",
-            "stars": 1414,
+            "stars": 1415,
             "topics": [
               "gamedev",
               "normalmap"
@@ -46174,11 +46175,11 @@
             "id": 45981801,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T02:07:10Z",
+            "last_commit": "2026-11-29T02:07:38Z",
             "open_issues": 459,
             "owner": "KhronosGroup",
             "repo": "SPIRV-Tools",
-            "stars": 1405,
+            "stars": 1406,
             "topics": []
           },
           "first_seen": "2026-08-28T14:23:32.046Z"
@@ -46303,7 +46304,7 @@
             "open_issues": 86,
             "owner": "itchio",
             "repo": "butler",
-            "stars": 1015,
+            "stars": 1016,
             "topics": [
               "bsdiff",
               "deployment",
@@ -46474,7 +46475,7 @@
             "open_issues": 16,
             "owner": "cpetry",
             "repo": "NormalMap-Online",
-            "stars": 565,
+            "stars": 566,
             "topics": []
           },
           "first_seen": "2026-08-28T14:23:32.046Z"
@@ -46705,7 +46706,7 @@
             "open_issues": 0,
             "owner": "cpetry",
             "repo": "TextureGenerator-Online",
-            "stars": 127,
+            "stars": 128,
             "topics": []
           },
           "first_seen": "2026-08-28T14:23:32.046Z"
@@ -47457,10 +47458,10 @@
                 "language": "CMake",
                 "license": "MIT",
                 "last_commit": "2026-11-27T23:47:11Z",
-                "open_issues": 1065,
+                "open_issues": 1064,
                 "owner": "microsoft",
                 "repo": "vcpkg",
-                "stars": 27654,
+                "stars": 27655,
                 "topics": [
                   "c",
                   "cmake",
@@ -47488,11 +47489,11 @@
                 "id": 1335132,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-20T21:17:45Z",
-                "open_issues": 443,
+                "last_commit": "2026-11-28T17:30:43Z",
+                "open_issues": 436,
                 "owner": "ninja-build",
                 "repo": "ninja",
-                "stars": 13391,
+                "stars": 13394,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:32.046Z"
@@ -47513,7 +47514,7 @@
                 "open_issues": 469,
                 "owner": "conan-io",
                 "repo": "conan",
-                "stars": 9567,
+                "stars": 9566,
                 "topics": [
                   "c",
                   "cmake",
@@ -47538,11 +47539,11 @@
                 "id": 25333299,
                 "language": "CMake",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-18T12:31:40Z",
+                "last_commit": "2026-11-28T17:16:01Z",
                 "open_issues": 6,
                 "owner": "Akagi201",
                 "repo": "learning-cmake",
-                "stars": 3295,
+                "stars": 3296,
                 "topics": [
                   "best-practices",
                   "c",
@@ -47571,7 +47572,7 @@
                 "open_issues": 3,
                 "owner": "leetal",
                 "repo": "ios-cmake",
-                "stars": 2182,
+                "stars": 2183,
                 "topics": [
                   "c",
                   "catalyst",
@@ -47613,7 +47614,7 @@
                 "open_issues": 4,
                 "owner": "cabinpkg",
                 "repo": "cabin",
-                "stars": 1522,
+                "stars": 1521,
                 "topics": [
                   "build-system",
                   "c-plus-plus",
@@ -48081,7 +48082,7 @@
             "open_issues": 647,
             "owner": "codecrafters-io",
             "repo": "build-your-own-x",
-            "stars": 566098,
+            "stars": 566295,
             "topics": [
               "awesome-list",
               "free",
@@ -48109,7 +48110,7 @@
             "open_issues": 103,
             "owner": "sindresorhus",
             "repo": "awesome",
-            "stars": 544134,
+            "stars": 544665,
             "topics": [
               "awesome",
               "awesome-list",
@@ -48136,7 +48137,7 @@
             "open_issues": 286,
             "owner": "fffaraz",
             "repo": "awesome-cpp",
-            "stars": 74666,
+            "stars": 74681,
             "topics": [
               "awesome",
               "awesome-list",
@@ -48167,10 +48168,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2024-09-01T20:32:39Z",
-            "open_issues": 382,
+            "open_issues": 383,
             "owner": "sdras",
             "repo": "awesome-actions",
-            "stars": 28472,
+            "stars": 28473,
             "topics": [
               "actions",
               "actions-list",
@@ -48197,10 +48198,10 @@
             "language": "Markdown",
             "license": "MIT",
             "last_commit": "2026-11-28T02:45:02Z",
-            "open_issues": 1,
+            "open_issues": 3,
             "owner": "ellisonleao",
             "repo": "magictools",
-            "stars": 17889,
+            "stars": 17898,
             "topics": [
               "art",
               "awesome",
@@ -48238,7 +48239,7 @@
             "open_issues": 0,
             "owner": "rigtorp",
             "repo": "awesome-modern-cpp",
-            "stars": 13198,
+            "stars": 13200,
             "topics": [
               "cpp",
               "cpp11",
@@ -48308,7 +48309,7 @@
             "open_issues": 2,
             "owner": "hellerve",
             "repo": "programming-talks",
-            "stars": 7369,
+            "stars": 7370,
             "topics": [
               "list",
               "programming-talks",
@@ -48333,7 +48334,7 @@
             "open_issues": 5,
             "owner": "onqtam",
             "repo": "awesome-cmake",
-            "stars": 5453,
+            "stars": 5454,
             "topics": [
               "awesome",
               "awesome-list",
@@ -48364,7 +48365,7 @@
             "open_issues": 3,
             "owner": "MattPD",
             "repo": "cpplinks",
-            "stars": 5313,
+            "stars": 5312,
             "topics": [
               "assembly",
               "c-plus-plus",
@@ -48414,7 +48415,7 @@
             "open_issues": 13,
             "owner": "vinjn",
             "repo": "awesome-vulkan",
-            "stars": 3734,
+            "stars": 3733,
             "topics": [
               "amd",
               "arm",
@@ -48469,7 +48470,7 @@
             "language": null,
             "license": "CC-BY-SA-4.0",
             "last_commit": "2026-08-25T18:12:52Z",
-            "open_issues": 51,
+            "open_issues": 52,
             "owner": "Calinou",
             "repo": "awesome-gamedev",
             "stars": 3240,
@@ -49161,7 +49162,7 @@
             "open_issues": 27,
             "owner": "jwasham",
             "repo": "coding-interview-university",
-            "stars": 365150,
+            "stars": 365191,
             "topics": [
               "algorithm",
               "algorithms",
@@ -49195,7 +49196,7 @@
             "open_issues": 30,
             "owner": "mtdvio",
             "repo": "every-programmer-should-know",
-            "stars": 100705,
+            "stars": 100703,
             "topics": [
               "cc-by",
               "collection",
@@ -49222,7 +49223,7 @@
             "open_issues": 131,
             "owner": "kdn251",
             "repo": "interviews",
-            "stars": 65584,
+            "stars": 65582,
             "topics": [
               "algorithm",
               "algorithm-challenges",
@@ -49264,7 +49265,7 @@
             "open_issues": 23,
             "owner": "viraptor",
             "repo": "reverse-interview",
-            "stars": 28672,
+            "stars": 28671,
             "topics": []
           },
           "first_seen": "2026-08-28T14:23:32.046Z"
@@ -49285,7 +49286,7 @@
             "open_issues": 31,
             "owner": "miloyip",
             "repo": "game-programmer",
-            "stars": 18760,
+            "stars": 18761,
             "topics": []
           },
           "first_seen": "2026-08-28T14:23:32.046Z"
@@ -49306,7 +49307,7 @@
             "open_issues": 17,
             "owner": "Olshansk",
             "repo": "interview",
-            "stars": 18392,
+            "stars": 18394,
             "topics": [
               "google-interview",
               "guide",
@@ -49333,7 +49334,7 @@
             "open_issues": 20,
             "owner": "ntegrals",
             "repo": "openbrowser",
-            "stars": 9599,
+            "stars": 9601,
             "topics": [
               "ai-agents",
               "automation",
@@ -49388,7 +49389,7 @@
             "open_issues": 88,
             "owner": "ncase",
             "repo": "trust",
-            "stars": 6349,
+            "stars": 6352,
             "topics": []
           },
           "first_seen": "2026-08-28T14:23:32.046Z"
@@ -49435,11 +49436,11 @@
             "id": 9384267,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-27T14:45:59Z",
-            "open_issues": 804,
+            "last_commit": "2026-11-29T03:35:30Z",
+            "open_issues": 815,
             "owner": "electron",
             "repo": "electron",
-            "stars": 124165,
+            "stars": 124190,
             "topics": [
               "c-plus-plus",
               "chrome",
@@ -49470,7 +49471,7 @@
             "open_issues": 97,
             "owner": "animate-css",
             "repo": "animate.css",
-            "stars": 83079,
+            "stars": 83083,
             "topics": [
               "animation",
               "css",
@@ -49584,7 +49585,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T10:31:47.403Z",
+    "last_updated": "2026-11-29T10:31:08.477Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome C++ (mainly) things for Game Development. Inspired by awesome-... stuff. ",
